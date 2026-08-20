@@ -291,6 +291,8 @@ def bloco_indice_ingredientes(todas_as_receitas):
     p.append('<p class="eyebrow">Refer\u00eancia</p>')
     p.append('<h1 class="titulo">\u00cdndice de Ingredientes e Substitutos</h1>')
     p.append('<p class="subtitulo">Ordem alfab\u00e9tica \u00b7 propor\u00e7\u00e3o calculada quando aplic\u00e1vel</p>')
+    p.append('<p class="credito">\u00c1gua n\u00e3o entra neste \u00edndice \u2014 \u00e9 o \u00fanico ingrediente do '
+             'livro sem substituto ou variante relevante.</p>')
     letra_atual = None
     for item in itens:
         letra = unicodedata.normalize("NFKD", item["nome"][0]).encode("ascii", "ignore").decode().upper()

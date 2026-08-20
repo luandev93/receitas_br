@@ -85,7 +85,7 @@ _BASE = [
         {"substituto": "Canela em pau moída na hora", "proporcao": "1 colher de ch\u00e1 = 1 pau pequeno moído",
          "nota": "sabor mais fresco e intenso"},
     ]),
-    ("Carne-seca / Charque / Carne de sol", [r"carne seca|carne de sol|charque"], [
+    ("Carne-seca / Charque / Carne de sol", [r"carne[- ]seca|carne de sol|charque"], [
         {"substituto": "Uma pela outra (carne-seca \u2194 charque \u2194 carne de sol)", "proporcao": "1:1 em peso",
          "nota": "s\u00e3o produtos irm\u00e3os; a carne de sol \u00e9 menos salgada e pede menos tempo de dessalga"},
         {"substituto": "Peito bovino fresco + 1 colher de sopa de sal por 500 g, curado 24 h na geladeira", "proporcao": "1:1 em peso",
@@ -94,7 +94,7 @@ _BASE = [
     ("Castanha de caju", [r"castanha de caju"], [
         {"substituto": "Amendoim torrado sem pele", "proporcao": "1:1", "nota": "sabor mais rústico e adocicado"},
     ]),
-    ("Cebola", [r"\bcebola\b"], [
+    ("Cebola", [r"\bcebola"], [
         {"substituto": "Cebola roxa", "proporcao": "1:1", "nota": "sabor mais ac\u00fablico e adocicado ao refogar"},
         {"substituto": "Alho-por\u00f3 (parte branca)", "proporcao": "1:1 em peso", "nota": "sabor mais suave"},
     ]),
@@ -186,7 +186,7 @@ _BASE = [
     ("Leite integral", [r"leite integral"], [
         {"substituto": "Leite semidesnatado", "proporcao": "1:1", "nota": "resultado um pouco menos cremoso"},
     ]),
-    ("Lim\u00e3o", [r"lim[õo]es?"], [
+    ("Lim\u00e3o", [r"lim\u00e3o|lim\u00f5es|limoes|limao"], [
         {"substituto": "Vinagre branco", "proporcao": "suco de 1 lim\u00e3o = 1 colher de sopa de vinagre",
          "nota": "cumpre a fun\u00e7\u00e3o \u00e1cida; perde o aroma cítrico"},
     ]),
@@ -217,7 +217,7 @@ _BASE = [
     ("Mussarela", [r"mussarela"], [
         {"substituto": "Queijo prato ralado", "proporcao": "1:1", "nota": "derrete de forma parecida"},
     ]),
-    ("Ovo", [r"\bovos?\b|\bgemas?\b"], [
+    ("Ovo", [r"\bovos?\b|\bgemas?\b|\bclaras?\b"], [
         {"substituto": "Substituto comercial de ovo em p\u00f3", "proporcao": "conforme instru\u00e7\u00e3o do fabricante",
          "nota": "s\u00f3 recomendado em receitas assadas -- n\u00e3o funciona em fritura de ovo inteiro"},
     ]),
@@ -232,7 +232,7 @@ _BASE = [
         {"substituto": "Frango caipira inteiro", "proporcao": "1:1 em peso",
          "nota": "sabor mais suave; reduza o tempo de cozimento em cerca de 40 minutos"},
     ]),
-    ("Peixe firme (garoupa/robalo)", [r"garoupa|robalo|posta de peixe firme"], [
+    ("Peixe firme (garoupa/robalo)", [r"garoupa|robalo|peixe firme"], [
         {"substituto": "Cação em postas", "proporcao": "1:1 em peso", "nota": "textura firme parecida, sabor um pouco mais marcante"},
     ]),
     ("Pequi", [r"\bpequi"], [
@@ -247,7 +247,7 @@ _BASE = [
         {"substituto": "Pimenta-do-reino branca", "proporcao": "1:1",
          "nota": "sabor mais suave e sem os pontinhos pretos"},
     ]),
-    ("Piment\u00e3o", [r"piment\u00e3o"], [
+    ("Piment\u00e3o", [r"piment\u00e3o|piment\u00f5es|pimentoes"], [
         {"substituto": "Piment\u00e3o de outra cor (verde \u2194 amarelo \u2194 vermelho)", "proporcao": "1:1",
          "nota": "o verde \u00e9 mais amargo; o vermelho, mais adocicado"},
     ]),
@@ -284,6 +284,179 @@ _BASE = [
     ]),
     ("Vinagre", [r"vinagre"], [
         {"substituto": "Suco de lim\u00e3o", "proporcao": "1:1", "nota": "leve nota c\u00edtrica a mais"},
+    ]),
+
+    # ---- lote 2: entradas que faltavam para o lote 2 e o bonus ----
+    ("\u00d3leo (vegetal)", [r"\u00f3leo(?!\s+de\s+dend)"], [
+        {"substituto": "\u00d3leo de canola ou girassol", "proporcao": "1:1",
+         "nota": "praticamente intercambi\u00e1veis para refogar e fritar"},
+    ]),
+    ("Pimenta malagueta", [r"pimenta malagueta|pimentas malagueta"], [
+        {"substituto": "Pimenta dedo-de-mo\u00e7a sem semente", "proporcao": "1:1",
+         "nota": "bem menos ardida -- use o dobro se quiser aproximar o n\u00edvel de picância"},
+    ]),
+    ("Urucum (colorau)", [r"urucum|colorau"], [
+        {"substituto": "P\u00e1prica doce + uma pitada de a\u00e7\u00fdcar", "proporcao": "1:1",
+         "nota": "d\u00e1 cor parecida; o urucum tem sabor mais terroso que a p\u00e1prica"},
+    ]),
+    ("Ab\u00f3bora", [r"ab\u00f3bora"], [
+        {"substituto": "Moranga ou ab\u00f3bora-japonesa (kabotiá)", "proporcao": "1:1 em peso",
+         "nota": "todas cozinham e desmancham de forma parecida"},
+    ]),
+    ("Batata", [r"\bbatatas?\b"], [
+        {"substituto": "Batata-doce", "proporcao": "1:1 em peso",
+         "nota": "sabor mais adocicado; reduza o tempo de cozimento em cerca de 5 minutos"},
+    ]),
+    ("Mi\u00fadas de porco", [r"mi\u00fadas de porco|f\u00edgado, cora\u00e7\u00e3o"], [
+        {"substituto": "Sem substituto direto", "proporcao": "\u2014",
+         "nota": "o sarapatel \u00e9 definido pelas mi\u00fadas; trocar por carne comum descaracteriza o prato"},
+    ]),
+    ("Peixe de \u00e1gua doce (tambaqui, pacu, surubim, pirarucu)",
+     [r"tambaqui|pacu\b|surubim|pirarucu"], [
+        {"substituto": "Um pelo outro entre essas quatro esp\u00e9cies", "proporcao": "1:1 em peso",
+         "nota": "todas t\u00eam carne firme; fora da Amaz\u00f4nia, cavala ou badejo tamb\u00e9m funcionam"},
+    ]),
+    ("Leite condensado", [r"leite condensado"], [
+        {"substituto": "Leite condensado caseiro (leite + a\u00e7\u00facar reduzidos)", "proporcao": "1 lata (395 g) = 1 litro de leite fervido com 300 g de a\u00e7\u00facar at\u00e9 reduzir \u00e0 metade",
+         "nota": "leva cerca de 40 minutos em fogo baixo, mexendo de vez em quando"},
+    ]),
+    ("Marreco", [r"\bmarreco\b"], [
+        {"substituto": "Pato caipira ou peru pequeno", "proporcao": "1:1 em peso",
+         "nota": "ajuste o tempo de forno pelo peso real da ave escolhida"},
+    ]),
+    ("Salsinha", [r"salsinha"], [
+        {"substituto": "Coentro (se o sabor c\u00edtrico n\u00e3o incomodar)", "proporcao": "1:1",
+         "nota": "troca o perfil de sabor -- use s\u00f3 se topar a diferen\u00e7a"},
+    ]),
+    ("P\u00e3o franc\u00eas", [r"p\u00e3o franc\u00eas|paes franceses"], [
+        {"substituto": "Baguete fatiada", "proporcao": "1:1 em peso", "nota": "miolo um pouco mais denso"},
+    ]),
+    ("Tender su\u00edno", [r"\btender\b"], [
+        {"substituto": "Pernil su\u00edno defumado", "proporcao": "1:1 em peso",
+         "nota": "menos suculento que o tender; regue mais vezes com a calda durante o forno"},
+    ]),
+    ("Laranja", [r"laranjas?\b"], [
+        {"substituto": "Tangerina", "proporcao": "1:1 em suco", "nota": "sabor mais doce e menos \u00e1cido"},
+    ]),
+    ("Bacalhau", [r"bacalhau"], [
+        {"substituto": "Peixe branco salgado (saithe ou pescada salgada)", "proporcao": "1:1 em peso",
+         "nota": "sabor mais suave; dessalgue do mesmo jeito"},
+    ]),
+    ("Cravo-da-\u00edndia", [r"cravo|cravos"], [
+        {"substituto": "Canela em pau + uma pitada de noz-moscada", "proporcao": "2 cravos = 1 pitada de noz-moscada",
+         "nota": "n\u00e3o reproduz o sabor exato, mas mant\u00e9m a nota quente e adocicada"},
+    ]),
+    ("Amendoim", [r"amendoim"], [
+        {"substituto": "Castanha de caju picada", "proporcao": "1:1", "nota": "sabor mais suave e adocicado"},
+    ]),
+    ("Castanha-do-Par\u00e1", [r"castanha-do-par\u00e1"], [
+        {"substituto": "Castanha de caju ou amêndoa", "proporcao": "1:1", "nota": "perde o sabor amanteigado caracter\u00edstico"},
+    ]),
+    ("Chocolate (p\u00f3 ou granulado)", [r"chocolate em p\u00f3|chocolate granulado"], [
+        {"substituto": "Cacau em p\u00f3 100% + a\u00e7\u00facar", "proporcao": "1 colher de chocolate 50% = 1/2 colher de cacau 100% + 1/2 colher de a\u00e7\u00facar",
+         "nota": "ajuste o a\u00e7\u00facar do restante da receita, o cacau puro \u00e9 mais amargo"},
+    ]),
+    ("Farinha de rosca", [r"farinha de rosca"], [
+        {"substituto": "P\u00e3o amanhecido triturado", "proporcao": "1:1", "nota": "textura um pouco mais grossa"},
+    ]),
+    ("Queijo parmes\u00e3o", [r"parmes\u00e3o"], [
+        {"substituto": "Queijo gr\u00e3o pad\u00e3o ralado", "proporcao": "1:1", "nota": "sabor mais suave e menos salgado"},
+    ]),
+    ("Rapadura", [r"rapadura"], [
+        {"substituto": "A\u00e7\u00facar mascavo compactado", "proporcao": "1:1 em peso",
+         "nota": "derrete mais r\u00e1pido que a rapadura em bloco"},
+    ]),
+    ("Caranguejo", [r"caranguejos?\b"], [
+        {"substituto": "Siri", "proporcao": "1:1 em peso",
+         "nota": "siri \u00e9 menor e mais f\u00e1cil de limpar; ajuste o tempo de cozimento para menos"},
+    ]),
+    ("Massa fresca para lasanha", [r"massa fresca para lasanha|discos de massa"], [
+        {"substituto": "Massa de lasanha seca pr\u00e9-cozida", "proporcao": "1:1",
+         "nota": "cozinhe 1 minuto a mais na \u00e1gua fervente antes de rechear"},
+    ]),
+    ("Coco ralado", [r"coco ralado"], [
+        {"substituto": "Coco ralado desidratado hidratado em \u00e1gua morna", "proporcao": "100 g desidratado + 50 ml de \u00e1gua morna = 150 g fresco",
+         "nota": "deixe hidratando por 10 minutos antes de usar"},
+    ]),
+    ("Damasco seco", [r"damasco"], [
+        {"substituto": "Ameixa seca picada", "proporcao": "1:1", "nota": "sabor mais adocicado e menos ac\u00edtico"},
+    ]),
+    ("Uva-passa", [r"uva-passa"], [
+        {"substituto": "Cranberry seco picado", "proporcao": "1:1", "nota": "mais \u00e1cido que a uva-passa"},
+    ]),
+    ("Vinho branco seco", [r"vinho branco"], [
+        {"substituto": "Caldo de galinha + 1 colher de ch\u00e1 de vinagre por 100 ml", "proporcao": "1:1",
+         "nota": "vers\u00e3o sem \u00e1lcool; perde a complexidade do vinho"},
+    ]),
+    ("Ma\u00e7\u00e3", [r"ma\u00e7[\u00e3a]s?\b"], [
+        {"substituto": "Pera", "proporcao": "1:1 em peso", "nota": "textura parecida, sabor mais floral"},
+    ]),
+    ("Molho branco (bechamel)", [r"molho branco|bechamel"], [
+        {"substituto": "Bechamel caseiro (manteiga + farinha + leite)", "proporcao": "30 g de manteiga + 30 g de farinha + 400 ml de leite substituem 200 ml de bechamel pronto",
+         "nota": "derreta a manteiga, junte a farinha, cozinhe 1 minuto e adicione o leite aos poucos"},
+    ]),
+    ("Ostras", [r"ostras?\b"], [
+        {"substituto": "Mexilh\u00f5es", "proporcao": "1:1 em peso", "nota": "sabor mais intenso; reduza o tempo de forno em 2 minutos"},
+    ]),
+    ("Banha", [r"\bbanha\b"], [
+        {"substituto": "\u00d3leo neutro", "proporcao": "1:1", "nota": "perde o sabor suíno caracter\u00edstico"},
+    ]),
+    ("Mostarda", [r"mostarda"], [
+        {"substituto": "Mel + uma pitada de vinagre", "proporcao": "1 colher de mostarda = 1 colher de mel + 1/2 colher de vinagre",
+         "nota": "perde o picante da mostarda, mant\u00e9m o equil\u00edbrio doce-\u00e1cido"},
+    ]),
+    ("Presunto", [r"presunto"], [
+        {"substituto": "Peito de peru fatiado", "proporcao": "1:1", "nota": "sabor mais suave e menos gorduroso"},
+    ]),
+    ("Siri", [r"\bsiri\b|siri desfiado"], [
+        {"substituto": "Caranguejo desfiado", "proporcao": "1:1 em peso", "nota": "sabor um pouco mais forte"},
+    ]),
+    ("Sangue de porco", [r"sangue de porco"], [
+        {"substituto": "Sem substituto real", "proporcao": "\u2014",
+         "nota": "o sarapatel \u00e9 definido pelo sangue cozido; sem ele, o prato \u00e9 outra coisa (vira um guisado de mi\u00fadas comum)"},
+    ]),
+    ("Creme de leite fresco", [r"creme de leite fresco"], [
+        {"substituto": "Creme de leite de caixinha (n\u00e3o o de lata)", "proporcao": "1:1",
+         "nota": "bate com menos volume que o fresco; n\u00e3o use o de lata com soro, ele nao chantiliza"},
+    ]),
+    ("Milho (branco ou verde)", [r"milho branco|milho verde"], [
+        {"substituto": "Milho verde congelado ou em lata, escorrido", "proporcao": "1:1 em peso",
+         "nota": "pr\u00e1tico fora da safra; textura levemente mais macia"},
+    ]),
+    ("Pinh\u00e3o", [r"pinh\u00e3o"], [
+        {"substituto": "Sem substituto real", "proporcao": "\u2014",
+         "nota": "semente da araucária, sabor \u00fanico e sazonal (abril a julho) -- sem equivalente fora dessa \u00e9poca"},
+    ]),
+    ("Lentilha", [r"lentilha"], [
+        {"substituto": "Gr\u00e3o-de-bico", "proporcao": "1:1 em peso",
+         "nota": "textura mais firme; aumente o tempo de cozimento em cerca de 15 minutos"},
+    ]),
+    ("Feij\u00e3o preto", [r"feij\u00e3o preto"], [
+        {"substituto": "Feij\u00e3o carioca", "proporcao": "1:1", "nota": "sabor mais suave, caldo menos escuro"},
+    ]),
+    ("Peru (ave)", [r"\bperu\b|peru de \d"], [
+        {"substituto": "Frango caipira grande ou dois frangos m\u00e9dios", "proporcao": "1:1 em peso",
+         "nota": "reduza o tempo de forno -- o frango cozinha bem mais r\u00e1pido que o peru"},
+    ]),
+    ("Mel", [r"\bmel\b"], [
+        {"substituto": "A\u00e7\u00facar mascavo dissolvido em \u00e1gua quente", "proporcao": "150 g de mel = 150 g de a\u00e7\u00facar mascavo + 30 ml de \u00e1gua",
+         "nota": "perde o aroma floral do mel, mant\u00e9m o poder de caramelizar"},
+    ]),
+    ("Maracuj\u00e1", [r"maracuj\u00e1"], [
+        {"substituto": "Suco concentrado de maracuj\u00e1 industrializado", "proporcao": "1:1",
+         "nota": "mais pr\u00e1tico fora da safra; coe do mesmo jeito se tiver sementes"},
+    ]),
+    ("Guariroba", [r"guariroba"], [
+        {"substituto": "Palmito pupunha fatiado fino", "proporcao": "1:1 em peso",
+         "nota": "perde o amargor caracter\u00edstico da guariroba -- prato fica mais suave"},
+    ]),
+    ("Carne bovina (cubos para guisado)", [r"carne bovina em cubos"], [
+        {"substituto": "Acém ou m\u00fasculo em cubos", "proporcao": "1:1 em peso",
+         "nota": "cortes de segunda com boa quantidade de colágeno, ideais para cozimento longo"},
+    ]),
+    ("P\u00e3o (para farofa/rechear)", [r"p\u00e3o amanhecido|farofa de p\u00e3o"], [
+        {"substituto": "Torrada processada grosseiramente", "proporcao": "1:1 em peso",
+         "nota": "funciona igual para dar liga a farofas e recheios"},
     ]),
 ]
 
