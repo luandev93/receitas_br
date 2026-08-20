@@ -1,0 +1,161 @@
+[
+  {
+    "nome": "Tacacá",
+    "regiao": "Norte",
+    "estado": "PA",
+    "genero": "Sopas e Caldos",
+    "tempo": "40 min (+ 12 h de descanso do tucupi)",
+    "porcoes": "4 cuias",
+    "dificuldade": "Média",
+    "ingredientes": [
+      "1,5 litro de tucupi já fervido",
+      "4 dentes de alho amassados",
+      "6 folhas de chicória-do-pará",
+      "4 ramos de alfavaca",
+      "300 g de camarão seco salgado, descascado",
+      "150 g de jambu (só as folhas e talos macios)",
+      "80 g de goma de tapioca (polvilho azedo hidratado)",
+      "500 ml de água para a goma",
+      "Sal a gosto",
+      "Pimenta-de-cheiro a gosto"
+    ],
+    "preparo": [
+      "Ferva o tucupi por no mínimo 15 minutos em fogo médio, sem tampar, com o alho, a chicória e a alfavaca. Essa fervura é obrigatória: o tucupi cru contém ácido cianídrico.",
+      "Deixe o tucupi temperado descansar de um dia para o outro na geladeira e coe antes de usar.",
+      "Deixe o camarão seco de molho em água fria por 2 horas, trocando a água três vezes, para tirar o excesso de sal. Escorra.",
+      "Cozinhe o jambu em água fervente com sal por 5 minutos, até as folhas ficarem macias e a boca formigar levemente. Escorra e reserve.",
+      "Dissolva a goma de tapioca nos 500 ml de água fria, mexendo até não restar grumo.",
+      "Leve a goma dissolvida ao fogo baixo mexendo sem parar por cerca de 8 minutos, até engrossar e ficar translúcida como gel. Não deixe empelotar.",
+      "Aqueça o tucupi coado até levantar fervura e acerte o sal.",
+      "Monte na cuia: duas colheres da goma no fundo, cubra com o tucupi bem quente, adicione o jambu e finalize com o camarão. Sirva imediatamente."
+    ],
+    "dica": "A goma tem que ir para a cuia ainda morna. Se esfriar, endurece e vira bloco em vez de fio.",
+    "harmonizacao": "Suco de cupuaçu gelado ou uma cerveja pilsen bem gelada.",
+    "imagem": ""
+  },
+  {
+    "nome": "Acarajé",
+    "regiao": "Nordeste",
+    "estado": "BA",
+    "genero": "Lanches e Salgados",
+    "tempo": "1 h (+ 8 h de molho)",
+    "porcoes": "12 unidades",
+    "dificuldade": "Difícil",
+    "ingredientes": [
+      "500 g de feijão-fradinho",
+      "1 cebola média (cerca de 120 g)",
+      "1 colher de chá de sal",
+      "1 litro de azeite de dendê para fritar",
+      "300 g de camarão seco para o vatapá",
+      "200 ml de leite de coco",
+      "100 g de castanha de caju torrada",
+      "1 pimenta-de-cheiro"
+    ],
+    "preparo": [
+      "Deixe o feijão-fradinho de molho em água fria por 8 horas.",
+      "Esfregue os grãos entre as mãos dentro d'água para soltar as cascas. Descarte as cascas que boiarem e repita até o feijão ficar branco.",
+      "Bata o feijão escorrido com a cebola no processador, sem adicionar água, até virar uma pasta grossa.",
+      "Bata a massa com uma colher de pau por 10 minutos, sempre no mesmo sentido, até ela clarear e crescer. Esse é o passo que faz o acarajé ficar leve.",
+      "Adicione o sal só nesse momento. Sal cedo demais faz a massa murchar.",
+      "Aqueça o dendê a 180 °C numa panela funda.",
+      "Molde os bolinhos com duas colheres e frite de três em três por cerca de 5 minutos, virando na metade, até dourarem por igual.",
+      "Escorra sobre grade, abra ao meio com uma faca e recheie com vatapá, caruru, salada e pimenta."
+    ],
+    "dica": "Se a massa não flutuar num copo d'água, ainda não foi batida o suficiente. Bata mais.",
+    "harmonizacao": "Água de coco gelada.",
+    "imagem": ""
+  },
+  {
+    "nome": "Galinhada com Pequi",
+    "regiao": "Centro-Oeste",
+    "estado": "GO",
+    "genero": "Pratos Principais",
+    "tempo": "1 h 20 min",
+    "porcoes": "6 porções",
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      "1 frango caipira de 1,8 kg cortado em pedaços",
+      "8 pequis frescos",
+      "3 xícaras de arroz agulhinha (600 g)",
+      "1 cebola grande picada",
+      "5 dentes de alho amassados",
+      "3 colheres de sopa de óleo",
+      "1 colher de chá de açafrão-da-terra",
+      "1,2 litro de água fervente",
+      "1 maço de cheiro-verde picado",
+      "Sal e pimenta-do-reino a gosto"
+    ],
+    "preparo": [
+      "Tempere o frango com alho, sal e pimenta e deixe descansar por 30 minutos.",
+      "Refogue o frango no óleo quente, em duas levas, até dourar bem de todos os lados. Reserve.",
+      "Na mesma panela, refogue a cebola até ficar transparente e junte o açafrão.",
+      "Volte o frango à panela, acrescente os pequis inteiros e cubra com 400 ml da água fervente. Cozinhe tampado por 25 minutos.",
+      "Junte o arroz lavado e escorrido, mexendo para envolver na gordura.",
+      "Acrescente o restante da água fervente, acerte o sal e cozinhe tampado em fogo baixo por 18 minutos, sem mexer.",
+      "Desligue, finalize com cheiro-verde e deixe descansar tampado por 10 minutos antes de servir."
+    ],
+    "dica": "Nunca morda o caroço do pequi. Raspe a polpa amarela com os dentes, de leve — os espinhos internos são finíssimos e ficam na garganta.",
+    "harmonizacao": "Cerveja lager gelada ou uma cachaça de alambique goiana.",
+    "imagem": ""
+  },
+  {
+    "nome": "Pão de Queijo",
+    "regiao": "Sudeste",
+    "estado": "MG",
+    "genero": "Massas e Pães",
+    "tempo": "45 min",
+    "porcoes": "30 unidades",
+    "dificuldade": "Fácil",
+    "ingredientes": [
+      "500 g de polvilho azedo",
+      "250 ml de leite integral",
+      "100 ml de óleo",
+      "1 colher de chá de sal",
+      "2 ovos grandes",
+      "250 g de queijo minas meia-cura ralado grosso"
+    ],
+    "preparo": [
+      "Aqueça o forno a 200 °C.",
+      "Leve o leite, o óleo e o sal ao fogo até levantar fervura completa.",
+      "Despeje o líquido fervendo sobre o polvilho e misture com uma colher até formar uma massa grumosa. Essa é a escalda e ela precisa ser feita com o líquido realmente fervendo.",
+      "Espere a massa amornar por 10 minutos, até dar para encostar a mão.",
+      "Sove a massa acrescentando os ovos um a um, até incorporar completamente.",
+      "Junte o queijo ralado e sove até a massa ficar lisa e soltar das mãos.",
+      "Modele bolinhas de 30 g e distribua na assadeira com 3 cm entre elas.",
+      "Asse por 20 a 25 minutos, até crescerem e dourarem levemente. Não abra o forno nos primeiros 15 minutos."
+    ],
+    "dica": "Polvilho doce dá um pão de queijo mais liso e macio; o azedo dá casca crocante e miolo oco. Meio a meio é o equilíbrio da maioria das casas mineiras.",
+    "harmonizacao": "Café coado forte, sem açúcar.",
+    "imagem": ""
+  },
+  {
+    "nome": "Barreado",
+    "regiao": "Sul",
+    "estado": "PR",
+    "genero": "Pratos Principais",
+    "tempo": "14 h",
+    "porcoes": "8 porções",
+    "dificuldade": "Média",
+    "ingredientes": [
+      "2 kg de patinho ou coxão mole em cubos de 4 cm",
+      "300 g de bacon em cubos",
+      "3 cebolas grandes picadas",
+      "6 dentes de alho amassados",
+      "2 folhas de louro",
+      "1 colher de sopa de cominho em pó",
+      "300 g de farinha de mandioca para a vedação",
+      "Água morna para a vedação",
+      "Sal e pimenta-do-reino a gosto"
+    ],
+    "preparo": [
+      "Misture a carne com o bacon, a cebola, o alho, o louro, o cominho, o sal e a pimenta numa panela de barro. Deixe marinar por 2 horas.",
+      "Cubra a panela com a tampa e vede toda a junção com uma pasta feita de farinha de mandioca e água morna, até não sobrar nenhuma fresta.",
+      "Leve ao forno a 120 °C por 12 horas, sem abrir em nenhum momento.",
+      "Retire do forno, quebre a vedação e mexa com uma colher de pau até a carne se desfazer completamente e virar um creme escuro.",
+      "Sirva sobre farinha de mandioca fina, com banana-da-terra em rodelas e laranja."
+    ],
+    "dica": "A vedação não é folclore: ela é o que mantém o vapor dentro e cozinha a carne no próprio caldo. Panela mal vedada entrega barreado seco.",
+    "harmonizacao": "Cachaça de Morretes com limão ou um tinto leve.",
+    "imagem": ""
+  }
+]

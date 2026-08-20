@@ -1,2436 +1,637 @@
 [
   {
-    "id": 1,
     "nome": "Tacacá",
     "regiao": "Norte",
     "estado": "PA",
     "genero": "Sopas e Caldos",
-    "pagina": 19,
-    "tempo_minutos": 40,
-    "porcoes": 4,
-    "dificuldade": 2,
+    "tempo": "40 min (+ 12 h de descanso do tucupi)",
+    "porcoes": "4 cuias",
+    "dificuldade": "Média",
     "ingredientes": [
-      "200g de goma de tapioca",
-      "1L de tucupi",
-      "200g de camarão seco",
-      "1 maço de jambu",
-      "sal e pimenta a gosto"
+      "1,5 litro de tucupi já fervido",
+      "4 dentes de alho amassados",
+      "6 folhas de chicória-do-pará",
+      "4 ramos de alfavaca",
+      "300 g de camarão seco salgado, descascado",
+      "150 g de jambu (só as folhas e talos macãos)",
+      "80 g de goma de tapioca (polvilho azedo hidratado)",
+      "500 ml de água para a goma",
+      "Sal a gosto",
+      "Pimenta-de-cheiro a gosto"
     ],
-    "modo_preparo": [
-      "Ferva o tucupi com sal por 10 min",
-      "Cozinhe a goma em água até virar mingau transparente",
-      "Escalde o jambu",
-      "Monte na cuia: goma, tucupi, jambu e camarão"
+    "preparo": [
+      "Ferva o tucupi por no mínimo 15 minutos em fogo médio, sem tampar, com o alho, a chicória e a alfavaca. Essa fervura é obrigatória: o tucupi cru contém ácido cianídrico.",
+      "Deixe o tucupi temperado descansar de um dia para o outro na geladeira e coe antes de usar.",
+      "Deixe o camarão seco de molho em água fria por 2 horas, trocando a água três vezes, para tirar o excesso de sal. Escorra.",
+      "Cozinhe o jambu em água fervente com sal por 5 minutos, até as folhas ficarem macías e a boca formigar levemente. Escorra e reserve.",
+      "Dissolva a goma de tapioca nos 500 ml de água fria, mexendo até não restar grumo.",
+      "Leve a goma dissolvida ao fogo baixo mexendo sem parar por cerca de 8 minutos, até engrossar e ficar translúcida como gel.",
+      "Aqueça o tucupi coado até levantar fervura e acerte o sal.",
+      "Monte na cuia: duas colheres da goma no fundo, cubra com o tucupi bem quente, adicione o jambu e finalize com o camarão. Sirva imediatamente."
     ],
-    "dica_chef": "Sirva bem quente na cuia tradicional",
-    "harmonizacao": "Suco de bacaba ou água de coco",
-    "imagem": "img/receita_001.svg"
+    "dica": "A goma tem que ir para a cuia ainda morna. Se esfriar, endurece e vira bloco em vez de fio.",
+    "harmonizacao": "Suco de cupuaçu gelado ou uma cerveja pilsen bem gelada.",
+    "imagem": ""
   },
   {
-    "id": 2,
-    "nome": "Maniçoba",
-    "regiao": "Norte",
-    "estado": "PA",
-    "genero": "Pratos Principais",
-    "pagina": 21,
-    "tempo_minutos": 180,
-    "porcoes": 8,
-    "dificuldade": 3,
-    "ingredientes": [
-      "1kg de maniva moída",
-      "500g de carne seca",
-      "300g de costelinha",
-      "200g de linguiça",
-      "sal e pimenta"
-    ],
-    "modo_preparo": [
-      "Ferva a maniva por 3 dias trocando a água",
-      "Cozinhe as carnes dessalgadas",
-      "Misture tudo e cozinhe por 2h até engrossar"
-    ],
-    "dica_chef": "A maniva deve ferver bem para eliminar toxinas",
-    "harmonizacao": "Arroz branco e farinha d'água",
-    "imagem": "img/receita_002.svg"
-  },
-  {
-    "id": 3,
     "nome": "Pato no Tucupi",
     "regiao": "Norte",
     "estado": "PA",
     "genero": "Pratos Principais",
-    "pagina": 23,
-    "tempo_minutos": 90,
-    "porcoes": 6,
-    "dificuldade": 2,
+    "tempo": "2 h 30 min",
+    "porcoes": "6 porções",
+    "dificuldade": "Média",
     "ingredientes": [
-      "1 pato em pedaços",
-      "1L de tucupi",
-      "1 maço de jambu",
-      "alho, sal e pimenta"
+      "1 pato caipira de 2 kg limpo e em pedaços",
+      "2 limões espremidos (para limpar a carne)",
+      "6 dentes de alho amassados",
+      "1 cebola grande picada",
+      "2 litros de tucupi já fervido",
+      "300 g de jambu (folhas e talos macãos)",
+      "3 colheres de sopa de óleo",
+      "Sal a gosto",
+      "Pimenta-do-reino a gosto"
     ],
-    "modo_preparo": [
-      "Tempere e asse o pato até dourar",
-      "Ferva o tucupi",
-      "Escalde o jambu",
-      "Sirva o pato com tucupi e jambu"
+    "preparo": [
+      "Esfregue os pedaços de pato com o suco de limão e sal, deixe descansar 20 minutos e enxague.",
+      "Tempere o pato com metade do alho, sal e pimenta e deixe marinar por 1 hora na geladeira.",
+      "Doure os pedaços de pato no óleo quente, em levas, até a pele ficar dourada. Reserve.",
+      "Na mesma panela, refogue a cebola e o alho restante até murchar.",
+      "Volte o pato à panela, cubra com o tucupi fervido e cozinhe tampado em fogo baixo por 1 h 30, até a carne ficar bem macía.",
+      "Cozinhe o jambu separadamente em água fervente com sal por 5 minutos e escorra.",
+      "Junte o jambu à panela do pato nos últimos 10 minutos de cozimento, só para incorporar o sabor.",
+      "Acerte o sal e sirva com arroz branco e farinha de mandioca torrada."
     ],
-    "dica_chef": "Deixe o pato descansar antes de servir",
-    "harmonizacao": "Arroz branco e farinha",
-    "imagem": "img/receita_003.svg"
+    "dica": "Pato caipira pede cozimento longo e baixo. Pato de granja cozinha mais rápido: reduza o tempo em cerca de 30 minutos.",
+    "harmonizacao": "Arroz branco soltinho e farinha de mandioca torrada na manteiga.",
+    "imagem": ""
   },
   {
-    "id": 4,
-    "nome": "Vatapá Paraense",
+    "nome": "Maniçoba",
     "regiao": "Norte",
     "estado": "PA",
     "genero": "Pratos Principais",
-    "pagina": 25,
-    "tempo_minutos": 60,
-    "porcoes": 6,
-    "dificuldade": 2,
+    "tempo": "7 dias de cozimento da folha + 2 h de finalização",
+    "porcoes": "10 porções",
+    "dificuldade": "Difícil",
     "ingredientes": [
-      "300g de camarão",
-      "200g de pão amanhecido",
-      "200ml de leite de coco",
-      "100g de amendoim e castanha",
-      "azeite de dendê"
+      "2 kg de folha de maniva moída (já processada para consumo)",
+      "300 g de costelinha de porco salgada, dessalgada",
+      "300 g de lombo de porco em cubos",
+      "200 g de bacon em cubos",
+      "200 g de paio em rodelas",
+      "150 g de carne seca dessalgada e em cubos",
+      "2 cebolas grandes picadas",
+      "6 dentes de alho amassados",
+      "2 folhas de louro",
+      "Sal a gosto"
     ],
-    "modo_preparo": [
-      "Molhe o pão no leite",
-      "Bata com amendoim e castanha",
-      "Cozinhe com dendê e camarão até engrossar"
+    "preparo": [
+      "Cozinhe a folha de maniva moída em fogo baixo, em panela grande com água cobrindo, por no mínimo 7 dias corridos, trocando a água e fervendo por pelo menos 1 hora todo santo dia. Esse cozimento prolongado é obrigatório: a mandioca crua é tóxica e só fica segura após essa fervura extensa.",
+      "No último dia, escorra bem a maniva cozida e reserve.",
+      "Doure a costelinha, o lombo, o bacon e a carne seca em uma panela grande, em levas, até dourar.",
+      "Refogue a cebola e o alho na gordura que sobrou até murchar.",
+      "Volte as carnes à panela, junte o louro e cubra com água. Cozinhe tampado por 40 minutos.",
+      "Acrescente a maniva cozida e o paio, misture bem e cozinhe por mais 40 minutos em fogo baixo, mexendo de vez em quando.",
+      "Acerte o sal só no final -- a costelinha e a carne seca já salgam o prato.",
+      "Sirva com arroz branco e farinha de mandioca."
     ],
-    "dica_chef": "Mexa sempre para não grudar",
-    "harmonizacao": "Arroz e moqueca de peixe",
-    "imagem": "img/receita_004.svg"
+    "dica": "Nunca reduza o tempo de cozimento da folha de maniva. É o único passo desta receita que não admite atalho.",
+    "harmonizacao": "Cerveja pilsen bem gelada.",
+    "imagem": ""
   },
   {
-    "id": 5,
-    "nome": "Açaí com Peixe Frito",
-    "regiao": "Norte",
-    "estado": "PA",
-    "genero": "Pratos Principais",
-    "pagina": 27,
-    "tempo_minutos": 30,
-    "porcoes": 4,
-    "dificuldade": 1,
-    "ingredientes": [
-      "500g de polpa de açaí",
-      "4 filés de peixe",
-      "farinha de mandioca",
-      "sal e limão"
-    ],
-    "modo_preparo": [
-      "Bata a polpa de açaí até ficar cremosa",
-      "Tempere e frite o peixe",
-      "Sirva com farinha e açaí"
-    ],
-    "dica_chef": "O açaí deve ser grosso e sem açúcar",
-    "harmonizacao": "Suco de limão ou água",
-    "imagem": "img/receita_005.svg"
-  },
-  {
-    "id": 6,
-    "nome": "Bolo de Tapioca",
-    "regiao": "Norte",
-    "estado": "PA",
-    "genero": "Sobremesas",
-    "pagina": 29,
-    "tempo_minutos": 50,
-    "porcoes": 8,
-    "dificuldade": 1,
-    "ingredientes": [
-      "500g de tapioca granulada",
-      "400ml de leite de coco",
-      "200g de açúcar",
-      "100g de coco ralado"
-    ],
-    "modo_preparo": [
-      "Hidrate a tapioca no leite de coco",
-      "Misture açúcar e coco",
-      "Asse por 40 min"
-    ],
-    "dica_chef": "Sirva gelado com calda de coco",
-    "harmonizacao": "Café coado ou chá de ervas",
-    "imagem": "img/receita_006.svg"
-  },
-  {
-    "id": 7,
-    "nome": "Pirarucu de Casaca",
-    "regiao": "Norte",
-    "estado": "AM",
-    "genero": "Pratos Principais",
-    "pagina": 31,
-    "tempo_minutos": 70,
-    "porcoes": 6,
-    "dificuldade": 2,
-    "ingredientes": [
-      "1kg de pirarucu salgado",
-      "1kg de banana-da-terra",
-      "200ml de leite de coco",
-      "farinha, cebola e azeite"
-    ],
-    "modo_preparo": [
-      "Dessalgue e desfie o peixe",
-      "Frite as bananas",
-      "Monte camadas com farofa e leite de coco",
-      "Gratine"
-    ],
-    "dica_chef": "Dessalgue o peixe por 24h",
-    "harmonizacao": "Arroz branco e salada",
-    "imagem": "img/receita_007.svg"
-  },
-  {
-    "id": 8,
     "nome": "Peixe na Folha de Bananeira",
     "regiao": "Norte",
     "estado": "AM",
     "genero": "Pratos Principais",
-    "pagina": 33,
-    "tempo_minutos": 50,
-    "porcoes": 4,
-    "dificuldade": 1,
+    "tempo": "50 min",
+    "porcoes": "4 porções",
+    "dificuldade": "Fácil",
     "ingredientes": [
-      "4 postas de peixe",
-      "folhas de bananeira",
-      "alho, limão, sal",
-      "tomate e cebola"
+      "4 postas de tambaqui ou pirarucu (200 g cada)",
+      "3 limões espremidos",
+      "5 dentes de alho amassados",
+      "2 tomates em rodelas",
+      "1 cebola grande em rodelas",
+      "1 maço de coentro picado",
+      "2 folhas grandes de bananeira",
+      "3 colheres de sopa de azeite",
+      "Sal a gosto"
     ],
-    "modo_preparo": [
-      "Tempere o peixe",
-      "Embale nas folhas",
-      "Asse na brasa por 25 min"
+    "preparo": [
+      "Tempere as postas de peixe com o suco de limão, o alho e o sal e deixe marinar por 20 minutos.",
+      "Passe as folhas de bananeira rapidamente sobre a chama do fogão até ficarem levemente brilhantes e macias -- isso evita que rachem ao dobrar.",
+      "Estenda a folha, coloque uma posta de peixe no centro e cubra com rodelas de tomate, cebola e coentro.",
+      "Regue com um fio de azeite e feche o embrulho como um pacote, amarrando com um barbante culinário ou tiras da própria folha.",
+      "Repita o processo para as demais postas.",
+      "Grelhe os embrulhos em uma frigideira quente ou na brasa por 12 minutos de cada lado.",
+      "Sirva o embrulho fechado à mesa e abra na hora, para o vapor perfumado sair na frente de quem vai comer."
     ],
-    "dica_chef": "A folha dá aroma defumado",
-    "harmonizacao": "Farinha e vinagrete",
-    "imagem": "img/receita_008.svg"
+    "dica": "A folha de bananeira não se come -- ela funciona como panela natural, selando o vapor e perfumando o peixe.",
+    "harmonizacao": "Arroz branco e farinha de mandioca fina.",
+    "imagem": ""
   },
   {
-    "id": 9,
-    "nome": "Pudim de Cupuaçu",
-    "regiao": "Norte",
-    "estado": "AM",
-    "genero": "Sobremesas",
-    "pagina": 35,
-    "tempo_minutos": 60,
-    "porcoes": 8,
-    "dificuldade": 1,
+    "nome": "Acarajé",
+    "regiao": "Nordeste",
+    "estado": "BA",
+    "genero": "Lanches e Salgados",
+    "tempo": "1 h (+ 8 h de molho)",
+    "porcoes": "12 unidades",
+    "dificuldade": "Difícil",
     "ingredientes": [
-      "1 lata de leite condensado",
-      "200g de polpa de cupuaçu",
-      "3 ovos",
-      "calda de açúcar"
+      "500 g de feijão-fradinho",
+      "1 cebola média",
+      "1 colher de chá de sal",
+      "1 litro de azeite de dendê",
+      "300 g de camarão seco para o vatapá",
+      "200 ml de leite de coco",
+      "100 g de castanha de caju torrada",
+      "1 pimenta-de-cheiro"
     ],
-    "modo_preparo": [
-      "Bata tudo no liquidificador",
-      "Caramelize a forma",
-      "Asse em banho-maria por 45 min"
+    "preparo": [
+      "Deixe o feijão-fradinho de molho em água fria por 8 horas.",
+      "Esfregue os grãos entre as mãos dentro d'água para soltar as cascas. Descarte as cascas que boiarem e repita até o feijão ficar branco.",
+      "Bata o feijão escorrido com a cebola no processador, sem adicionar água, até virar uma pasta grossa.",
+      "Bata a massa com uma colher de pau por 10 minutos, sempre no mesmo sentido, até ela clarear e crescer.",
+      "Adicione o sal só nesse momento. Sal cedo demais faz a massa murchar.",
+      "Aqueça o dendê a 180 °C numa panela funda.",
+      "Molde os bolinhos com duas colheres e frite de três em três por cerca de 5 minutos, virando na metade, até dourarem por igual.",
+      "Escorra sobre grade, abra ao meio com uma faca e recheie com vatapá, salada e pimenta."
     ],
-    "dica_chef": "O cupuaçu equilibra o doce",
-    "harmonizacao": "Café ou chá preto",
-    "imagem": "img/receita_009.svg"
+    "dica": "Se a massa não flutuar num copo d'água, ainda não foi batida o suficiente. Bata mais.",
+    "harmonizacao": "Água de coco gelada.",
+    "imagem": ""
   },
   {
-    "id": 10,
-    "nome": "Farofa de Banana",
-    "regiao": "Norte",
-    "estado": "AM",
-    "genero": "Acompanhamentos",
-    "pagina": 37,
-    "tempo_minutos": 20,
-    "porcoes": 6,
-    "dificuldade": 1,
-    "ingredientes": [
-      "300g de farinha de mandioca",
-      "4 bananas-da-terra",
-      "100g de manteiga",
-      "cebola e sal"
-    ],
-    "modo_preparo": [
-      "Frite a banana",
-      "Refogue cebola na manteiga",
-      "Junte a farinha e a banana"
-    ],
-    "dica_chef": "Banana frita dá o toque doce",
-    "harmonizacao": "Carnes assadas e peixes",
-    "imagem": "img/receita_010.svg"
-  },
-  {
-    "id": 11,
-    "nome": "Baixaria",
-    "regiao": "Norte",
-    "estado": "AC",
-    "genero": "Pratos Principais",
-    "pagina": 39,
-    "tempo_minutos": 40,
-    "porcoes": 6,
-    "dificuldade": 2,
-    "ingredientes": [
-      "500g de carne moída",
-      "pão de milho",
-      "ovos cozidos",
-      "molho de tomate",
-      "cheiro-verde"
-    ],
-    "modo_preparo": [
-      "Refogue a carne com molho",
-      "Monte camadas com pão e ovos",
-      "Finalize com cheiro-verde"
-    ],
-    "dica_chef": "Prato típico do café da manhã acreano",
-    "harmonizacao": "Café preto ou suco natural",
-    "imagem": "img/receita_011.svg"
-  },
-  {
-    "id": 12,
-    "nome": "Quibe Assado Acreano",
-    "regiao": "Norte",
-    "estado": "AC",
-    "genero": "Lanches / Salgados",
-    "pagina": 41,
-    "tempo_minutos": 60,
-    "porcoes": 6,
-    "dificuldade": 1,
-    "ingredientes": [
-      "500g de trigo para quibe",
-      "300g de carne moída",
-      "hortelã, cebola e sal"
-    ],
-    "modo_preparo": [
-      "Hidrate o trigo",
-      "Misture com carne e temperos",
-      "Asse em tabuleiro por 35 min"
-    ],
-    "dica_chef": "Sirva com limão",
-    "harmonizacao": "Salada de folhas e homus",
-    "imagem": "img/receita_012.svg"
-  },
-  {
-    "id": 13,
-    "nome": "Caldo de Piranha",
-    "regiao": "Norte",
-    "estado": "RO",
-    "genero": "Sopas e Caldos",
-    "pagina": 43,
-    "tempo_minutos": 60,
-    "porcoes": 4,
-    "dificuldade": 2,
-    "ingredientes": [
-      "2 piranhas",
-      "cebola, tomate e cheiro-verde",
-      "sal e pimenta"
-    ],
-    "modo_preparo": [
-      "Cozinhe as piranhas",
-      "Coe o caldo",
-      "Bata a carne e volte à panela",
-      "Tempere"
-    ],
-    "dica_chef": "Caldo encorpado e nutritivo",
-    "harmonizacao": "Farinha e limão",
-    "imagem": "img/receita_013.svg"
-  },
-  {
-    "id": 14,
-    "nome": "Peixe Frito com Farofa",
-    "regiao": "Norte",
-    "estado": "RO",
-    "genero": "Pratos Principais",
-    "pagina": 45,
-    "tempo_minutos": 35,
-    "porcoes": 4,
-    "dificuldade": 1,
-    "ingredientes": [
-      "4 peixes inteiros",
-      "farinha de mandioca",
-      "limão, sal e óleo"
-    ],
-    "modo_preparo": [
-      "Tempere e frite o peixe",
-      "Prepare farofa",
-      "Sirva com limão"
-    ],
-    "dica_chef": "Peixe fresco é essencial",
-    "harmonizacao": "Arroz e vinagrete",
-    "imagem": "img/receita_014.svg"
-  },
-  {
-    "id": 15,
-    "nome": "Damurida",
-    "regiao": "Norte",
-    "estado": "RR",
-    "genero": "Pratos Principais",
-    "pagina": 47,
-    "tempo_minutos": 80,
-    "porcoes": 6,
-    "dificuldade": 3,
-    "ingredientes": [
-      "500g de carne de caça ou peixe",
-      "tucupi",
-      "folhas de pimenta",
-      "maniva"
-    ],
-    "modo_preparo": [
-      "Cozinhe a carne no tucupi",
-      "Junte folhas e maniva",
-      "Apure até encorpar"
-    ],
-    "dica_chef": "Receita indígena tradicional",
-    "harmonizacao": "Beiju e farinha",
-    "imagem": "img/receita_015.svg"
-  },
-  {
-    "id": 16,
-    "nome": "Peixe Moqueado",
-    "regiao": "Norte",
-    "estado": "RR",
-    "genero": "Pratos Principais",
-    "pagina": 49,
-    "tempo_minutos": 50,
-    "porcoes": 4,
-    "dificuldade": 2,
-    "ingredientes": [
-      "1 peixe inteiro",
-      "folhas de bananeira",
-      "sal e limão"
-    ],
-    "modo_preparo": [
-      "Tempere o peixe",
-      "Embale e asse sob brasas por 30 min"
-    ],
-    "dica_chef": "Técnica ancestral de defumação",
-    "harmonizacao": "Beiju e pimenta",
-    "imagem": "img/receita_016.svg"
-  },
-  {
-    "id": 17,
-    "nome": "Camarão no Tucupi",
-    "regiao": "Norte",
-    "estado": "AP",
-    "genero": "Pratos Principais",
-    "pagina": 51,
-    "tempo_minutos": 40,
-    "porcoes": 4,
-    "dificuldade": 2,
-    "ingredientes": [
-      "500g de camarão",
-      "500ml de tucupi",
-      "jambu",
-      "alho e dendê"
-    ],
-    "modo_preparo": [
-      "Refogue o camarão",
-      "Junte tucupi e jambu",
-      "Cozinhe por 10 min"
-    ],
-    "dica_chef": "Não deixe o camarão passar do ponto",
-    "harmonizacao": "Arroz e farinha",
-    "imagem": "img/receita_017.svg"
-  },
-  {
-    "id": 18,
-    "nome": "Bolo de Macaxeira",
-    "regiao": "Norte",
-    "estado": "AP",
-    "genero": "Sobremesas",
-    "pagina": 53,
-    "tempo_minutos": 70,
-    "porcoes": 8,
-    "dificuldade": 1,
-    "ingredientes": [
-      "1kg de macaxeira ralada",
-      "200ml de leite de coco",
-      "200g de açúcar",
-      "2 ovos"
-    ],
-    "modo_preparo": [
-      "Misture tudo",
-      "Asse por 50 min até dourar"
-    ],
-    "dica_chef": "Macaxeira fresca dá textura",
-    "harmonizacao": "Café ou chocolate quente",
-    "imagem": "img/receita_018.svg"
-  },
-  {
-    "id": 19,
-    "nome": "Galinhada Tocantinense",
-    "regiao": "Norte",
-    "estado": "TO",
-    "genero": "Pratos Principais",
-    "pagina": 55,
-    "tempo_minutos": 60,
-    "porcoes": 6,
-    "dificuldade": 1,
-    "ingredientes": [
-      "1 frango em pedaços",
-      "2 xícaras de arroz",
-      "pequi, cebola e açafrão"
-    ],
-    "modo_preparo": [
-      "Refogue o frango",
-      "Junte arroz e pequi",
-      "Cozinhe até secar"
-    ],
-    "dica_chef": "O pequi dá o aroma regional",
-    "harmonizacao": "Salada verde e farofa",
-    "imagem": "img/receita_019.svg"
-  },
-  {
-    "id": 20,
-    "nome": "Cocada de Buriti",
-    "regiao": "Norte",
-    "estado": "TO",
-    "genero": "Sobremesas",
-    "pagina": 57,
-    "tempo_minutos": 45,
-    "porcoes": 10,
-    "dificuldade": 1,
-    "ingredientes": [
-      "200g de polpa de buriti",
-      "300g de coco ralado",
-      "300g de açúcar"
-    ],
-    "modo_preparo": [
-      "Faça calda com açúcar",
-      "Junte coco e buriti",
-      "Apure até dar ponto"
-    ],
-    "dica_chef": "Buriti é o 'ouro do cerrado'",
-    "harmonizacao": "Café coado",
-    "imagem": "img/receita_020.svg"
-  },
-  {
-    "id": 21,
     "nome": "Moqueca Baiana",
     "regiao": "Nordeste",
     "estado": "BA",
     "genero": "Pratos Principais",
-    "pagina": 59,
-    "tempo_minutos": 45,
-    "porcoes": 4,
-    "dificuldade": 2,
+    "tempo": "50 min",
+    "porcoes": "4 porções",
+    "dificuldade": "Média",
     "ingredientes": [
-      "600g de peixe",
-      "200ml de leite de coco",
-      "3 colheres de dendê",
-      "pimentão, tomate e cebola",
-      "coentro"
+      "800 g de posta de peixe firme (garoupa ou robalo)",
+      "3 limões espremidos",
+      "4 dentes de alho amassados",
+      "2 tomates maduros em rodelas",
+      "1 cebola grande em rodelas",
+      "1 pimentão vermelho em tiras",
+      "1 pimentão amarelo em tiras",
+      "1 maço de coentro picado",
+      "400 ml de leite de coco",
+      "100 ml de azeite de dendê",
+      "Sal a gosto"
     ],
-    "modo_preparo": [
-      "Tempere o peixe",
-      "Alterne camadas com vegetais",
-      "Regue com coco e dendê",
-      "Cozinhe 25 min"
+    "preparo": [
+      "Tempere o peixe com o suco de limão, o alho e o sal e deixe marinar por 20 minutos.",
+      "Em uma panela de barro, monte camadas alternadas de cebola, tomate e pimentões no fundo.",
+      "Disponha os pedaços de peixe sobre as camadas de legumes.",
+      "Cubra com mais uma camada de tomate, cebola e pimentões.",
+      "Regue com o leite de coco e leve ao fogo médio, tampado, por 20 minutos, sem mexer para o peixe não desmanchar.",
+      "Regue com o azeite de dendê nos últimos 5 minutos de cozimento.",
+      "Finalize com o coentro picado por cima e sirva direto na panela de barro, com arroz branco e pirão."
     ],
-    "dica_chef": "Use panela de barro",
-    "harmonizacao": "Arroz e pirão",
-    "imagem": "img/receita_021.svg"
+    "dica": "Nunca mexa a moqueca com colher -- balance a panela pelas alças para não desmanchar o peixe.",
+    "harmonizacao": "Arroz branco e pirão feito com o próprio caldo da moqueca.",
+    "imagem": ""
   },
   {
-    "id": 22,
-    "nome": "Acarajé",
+    "nome": "Baião de Dois",
     "regiao": "Nordeste",
-    "estado": "BA",
-    "genero": "Entradas / Petiscos",
-    "pagina": 61,
-    "tempo_minutos": 60,
-    "porcoes": 10,
-    "dificuldade": 3,
+    "estado": "PB",
+    "genero": "Pratos Principais",
+    "tempo": "1 h (+ tempo de molho do feijão)",
+    "porcoes": "6 porções",
+    "dificuldade": "Fácil",
     "ingredientes": [
-      "500g de feijão fradinho",
-      "azeite de dendê para fritar",
-      "cebola e sal"
+      "300 g de feijão-de-corda cozido e escorrido",
+      "2 xícaras de arroz agulhinha (400 g)",
+      "200 g de carne de sol dessalgada e desfiada",
+      "150 g de queijo coalho em cubos",
+      "1 cebola média picada",
+      "3 dentes de alho amassados",
+      "2 colheres de sopa de manteiga de garrafa",
+      "1 maço de coentro picado",
+      "700 ml de água fervente",
+      "Sal a gosto"
     ],
-    "modo_preparo": [
-      "Triture o feijão hidratado",
-      "Bata até aerar",
-      "Frite no dendê",
-      "Recheie com vatapá e camarão"
+    "preparo": [
+      "Doure a carne de sol na manteiga de garrafa até as bordas ficarem crocantes. Reserve.",
+      "Na mesma panela, refogue a cebola e o alho até murchar.",
+      "Junte o arroz lavado e escorrido e refogue por 2 minutos, envolvendo nos temperos.",
+      "Acrescente o feijão cozido e a água fervente, acerte o sal e cozinhe tampado em fogo baixo por 18 minutos, sem mexer.",
+      "Volte a carne de sol à panela e misture delicadamente.",
+      "Desligue o fogo, deixe descansar tampado por 5 minutos.",
+      "Finalize com o queijo coalho em cubos e o coentro por cima, ainda quente para o queijo amolecer levemente."
     ],
-    "dica_chef": "A massa deve ficar leve",
-    "harmonizacao": "Vatapá e caruru",
-    "imagem": "img/receita_022.svg"
+    "dica": "Use o caldo do cozimento do feijão no lugar de parte da água do arroz -- dá mais sabor e cor.",
+    "harmonizacao": "Queijo coalho grelhado à parte e um copo de suco de caju.",
+    "imagem": ""
   },
   {
-    "id": 23,
     "nome": "Bobó de Camarão",
     "regiao": "Nordeste",
     "estado": "BA",
     "genero": "Pratos Principais",
-    "pagina": 63,
-    "tempo_minutos": 50,
-    "porcoes": 6,
-    "dificuldade": 2,
+    "tempo": "1 h",
+    "porcoes": "6 porções",
+    "dificuldade": "Média",
     "ingredientes": [
-      "500g de camarão",
-      "500g de macaxeira",
-      "200ml de leite de coco",
-      "dendê"
+      "800 g de camarão médio limpo",
+      "3 limões espremidos",
+      "1 kg de mandioca descascada e em pedaços",
+      "1 litro de água para cozinhar a mandioca",
+      "1 cebola grande picada",
+      "4 dentes de alho amassados",
+      "2 tomates maduros picados",
+      "1 pimentão verde picado",
+      "400 ml de leite de coco",
+      "80 ml de azeite de dendê",
+      "1 maço de coentro picado",
+      "Sal a gosto"
     ],
-    "modo_preparo": [
-      "Cozinhe e bata a macaxeira",
-      "Refogue o camarão",
-      "Junte tudo com coco e dendê"
+    "preparo": [
+      "Tempere o camarão com o suco de limão e sal e deixe marinar por 15 minutos.",
+      "Cozinhe a mandioca na água até ficar bem mole, cerca de 25 minutos. Escorra reservando 300 ml da água do cozimento.",
+      "Amasse ou bata a mandioca cozida com a água reservada até formar um creme liso.",
+      "Refogue a cebola, o alho, o tomate e o pimentão em metade do azeite de dendê até formar um molho encorpado.",
+      "Junte o creme de mandioca ao refogado e misture bem.",
+      "Adicione o leite de coco e cozinhe em fogo baixo por 10 minutos, mexendo sempre para não grudar no fundo.",
+      "Junte o camarão e cozinhe por mais 5 minutos, só até ele ficar rosado -- camarão passa do ponto rápido.",
+      "Regue com o restante do azeite de dendê, finalize com coentro e sirva com arroz branco."
     ],
-    "dica_chef": "Creme liso é o segredo",
-    "harmonizacao": "Arroz branco",
-    "imagem": "img/receita_023.svg"
+    "dica": "Tire o camarão do fogo assim que ele mudar de cor. Camarão cozido demais fica borrachudo.",
+    "harmonizacao": "Arroz branco e uma pimenta bem forte à parte.",
+    "imagem": ""
   },
   {
-    "id": 24,
-    "nome": "Xinxim de Galinha",
-    "regiao": "Nordeste",
-    "estado": "BA",
+    "nome": "Galinhada com Pequi",
+    "regiao": "Centro-Oeste",
+    "estado": "GO",
     "genero": "Pratos Principais",
-    "pagina": 65,
-    "tempo_minutos": 70,
-    "porcoes": 6,
-    "dificuldade": 2,
+    "tempo": "1 h 20 min",
+    "porcoes": "6 porções",
+    "dificuldade": "Fácil",
     "ingredientes": [
-      "1 galinha em pedaços",
-      "amendoim e castanha",
-      "dendê, camarão seco"
+      "1 frango caipira de 1,8 kg cortado em pedaços",
+      "8 pequis frescos",
+      "3 xícaras de arroz agulhinha (600 g)",
+      "1 cebola grande picada",
+      "5 dentes de alho amassados",
+      "3 colheres de sopa de óleo",
+      "1 colher de chá de açafrão-da-terra",
+      "1,2 litro de água fervente",
+      "1 maço de cheiro-verde picado",
+      "Sal a gosto",
+      "Pimenta-do-reino a gosto"
     ],
-    "modo_preparo": [
-      "Refogue a galinha",
-      "Bata amendoim com castanha",
-      "Cozinhe até o molho apurar"
+    "preparo": [
+      "Tempere o frango com alho, sal e pimenta e deixe descansar por 30 minutos.",
+      "Refogue o frango no óleo quente, em duas levas, até dourar bem de todos os lados. Reserve.",
+      "Na mesma panela, refogue a cebola até ficar transparente e junte o açafrão.",
+      "Volte o frango à panela, acrescente os pequis inteiros e cubra com 400 ml da água fervente. Cozinhe tampado por 25 minutos.",
+      "Junte o arroz lavado e escorrido, mexendo para envolver na gordura.",
+      "Acrescente o restante da água fervente, acerte o sal e cozinhe tampado em fogo baixo por 18 minutos, sem mexer.",
+      "Desligue, finalize com cheiro-verde e deixe descansar tampado por 10 minutos antes de servir."
     ],
-    "dica_chef": "Molho encorpado e escuro",
-    "harmonizacao": "Arroz e farofa",
-    "imagem": "img/receita_024.svg"
+    "dica": "Nunca morda o caroço do pequi. Raspe a polpa amarela com os dentes, de leve -- os espinhos internos são finíssimos e ficam na garganta.",
+    "harmonizacao": "Cerveja lager gelada ou uma cachaça de alambique goiana.",
+    "imagem": ""
   },
   {
-    "id": 25,
-    "nome": "Quindim",
-    "regiao": "Nordeste",
-    "estado": "BA",
-    "genero": "Sobremesas",
-    "pagina": 67,
-    "tempo_minutos": 50,
-    "porcoes": 12,
-    "dificuldade": 2,
-    "ingredientes": [
-      "12 gemas",
-      "200g de açúcar",
-      "100g de coco ralado",
-      "manteiga"
-    ],
-    "modo_preparo": [
-      "Misture gemas com açúcar e coco",
-      "Asse em banho-maria até dourar"
-    ],
-    "dica_chef": "Peneire as gemas para tirar a película",
-    "harmonizacao": "Café ou espumante",
-    "imagem": "img/receita_025.svg"
-  },
-  {
-    "id": 26,
-    "nome": "Bolo de Rolo",
-    "regiao": "Nordeste",
-    "estado": "PE",
-    "genero": "Sobremesas",
-    "pagina": 69,
-    "tempo_minutos": 90,
-    "porcoes": 10,
-    "dificuldade": 3,
-    "ingredientes": [
-      "500g de farinha de trigo",
-      "300g de manteiga e açúcar",
-      "ovos",
-      "goiabada cremosa"
-    ],
-    "modo_preparo": [
-      "Asse camadas finas de massa",
-      "Recheie com goiabada",
-      "Enrole em camadas"
-    ],
-    "dica_chef": "Camadas bem finas são a marca",
-    "harmonizacao": "Café ou chá",
-    "imagem": "img/receita_026.svg"
-  },
-  {
-    "id": 27,
-    "nome": "Caldeirada",
-    "regiao": "Nordeste",
-    "estado": "PE",
-    "genero": "Sopas e Caldos",
-    "pagina": 71,
-    "tempo_minutos": 60,
-    "porcoes": 6,
-    "dificuldade": 2,
-    "ingredientes": [
-      "1kg de peixes variados",
-      "batata, tomate e cebola",
-      "coentro e azeite"
-    ],
-    "modo_preparo": [
-      "Faça camadas de peixe e legumes",
-      "Cozinhe no próprio caldo"
-    ],
-    "dica_chef": "Use peixes firmes",
-    "harmonizacao": "Arroz e pirão",
-    "imagem": "img/receita_027.svg"
-  },
-  {
-    "id": 28,
-    "nome": "Bolo Souza Leão",
-    "regiao": "Nordeste",
-    "estado": "PE",
-    "genero": "Sobremesas",
-    "pagina": 73,
-    "tempo_minutos": 60,
-    "porcoes": 10,
-    "dificuldade": 2,
-    "ingredientes": [
-      "500g de macaxeira",
-      "400g de açúcar",
-      "leite de coco",
-      "ovos e manteiga"
-    ],
-    "modo_preparo": [
-      "Misture tudo",
-      "Asse até dourar"
-    ],
-    "dica_chef": "Receita de família tradicional pernambucana",
-    "harmonizacao": "Café ou vinho do Porto",
-    "imagem": "img/receita_028.svg"
-  },
-  {
-    "id": 29,
-    "nome": "Baião de Dois",
-    "regiao": "Nordeste",
-    "estado": "CE",
-    "genero": "Pratos Principais",
-    "pagina": 75,
-    "tempo_minutos": 50,
-    "porcoes": 6,
-    "dificuldade": 1,
-    "ingredientes": [
-      "2 xícaras de arroz",
-      "1 xícara de feijão verde",
-      "queijo coalho",
-      "coentro"
-    ],
-    "modo_preparo": [
-      "Cozinhe feijão e arroz juntos",
-      "Junte queijo e coentro"
-    ],
-    "dica_chef": "Queijo coalho dourado por cima",
-    "harmonizacao": "Carne de sol e paçoca",
-    "imagem": "img/receita_029.svg"
-  },
-  {
-    "id": 30,
-    "nome": "Peixada Cearense",
-    "regiao": "Nordeste",
-    "estado": "CE",
-    "genero": "Pratos Principais",
-    "pagina": 77,
-    "tempo_minutos": 50,
-    "porcoes": 4,
-    "dificuldade": 2,
-    "ingredientes": [
-      "4 postas de peixe",
-      "molho de tomate",
-      "leite de coco",
-      "pimentão e cebola"
-    ],
-    "modo_preparo": [
-      "Refogue o molho",
-      "Cozinhe o peixe no molho",
-      "Finalize com coentro"
-    ],
-    "dica_chef": "Peixe fresco não se mexe",
-    "harmonizacao": "Arroz e pirão",
-    "imagem": "img/receita_030.svg"
-  },
-  {
-    "id": 31,
-    "nome": "Paçoca de Carne",
-    "regiao": "Nordeste",
-    "estado": "CE",
-    "genero": "Lanches / Salgados",
-    "pagina": 79,
-    "tempo_minutos": 40,
-    "porcoes": 6,
-    "dificuldade": 2,
-    "ingredientes": [
-      "500g de carne seca",
-      "farinha de mandioca",
-      "cebola e manteiga"
-    ],
-    "modo_preparo": [
-      "Desfie a carne",
-      "Refogue com cebola",
-      "Misture na farinha"
-    ],
-    "dica_chef": "Sirva na cuia",
-    "harmonizacao": "Manteiga de garrafa",
-    "imagem": "img/receita_031.svg"
-  },
-  {
-    "id": 32,
-    "nome": "Munguzá",
-    "regiao": "Nordeste",
-    "estado": "CE",
-    "genero": "Sobremesas",
-    "pagina": 81,
-    "tempo_minutos": 60,
-    "porcoes": 8,
-    "dificuldade": 1,
-    "ingredientes": [
-      "300g de milho branco",
-      "200ml de leite de coco",
-      "açúcar e canela"
-    ],
-    "modo_preparo": [
-      "Cozinhe o milho",
-      "Junte leite de coco e açúcar",
-      "Sirva com canela"
-    ],
-    "dica_chef": "Deixe o milho de molho na véspera",
-    "harmonizacao": "Café ou chá",
-    "imagem": "img/receita_032.svg"
-  },
-  {
-    "id": 33,
-    "nome": "Torta de Caranguejo",
-    "regiao": "Nordeste",
-    "estado": "MA",
-    "genero": "Pratos Principais",
-    "pagina": 83,
-    "tempo_minutos": 70,
-    "porcoes": 6,
-    "dificuldade": 3,
-    "ingredientes": [
-      "500g de carne de caranguejo",
-      "massa de farinha",
-      "pimentão, tomate e cheiro-verde"
-    ],
-    "modo_preparo": [
-      "Refogue o caranguejo",
-      "Monte a torta com massa",
-      "Asse por 30 min"
-    ],
-    "dica_chef": "Caranguejo fresco faz diferença",
-    "harmonizacao": "Salada e molho de pimenta",
-    "imagem": "img/receita_033.svg"
-  },
-  {
-    "id": 34,
-    "nome": "Arroz de Cuxá",
-    "regiao": "Nordeste",
-    "estado": "MA",
-    "genero": "Pratos Principais",
-    "pagina": 85,
-    "tempo_minutos": 50,
-    "porcoes": 6,
-    "dificuldade": 2,
-    "ingredientes": [
-      "2 xícaras de arroz",
-      "vinagreira (cuxá)",
-      "camarão seco",
-      "gergelim"
-    ],
-    "modo_preparo": [
-      "Cozinhe o arroz",
-      "Junte cuxá e camarão",
-      "Finalize com gergelim"
-    ],
-    "dica_chef": "A vinagreira dá o sabor único",
-    "harmonizacao": "Peixe frito",
-    "imagem": "img/receita_034.svg"
-  },
-  {
-    "id": 35,
-    "nome": "Cuxá",
-    "regiao": "Nordeste",
-    "estado": "MA",
-    "genero": "Conservas e Molhos",
-    "pagina": 87,
-    "tempo_minutos": 40,
-    "porcoes": 6,
-    "dificuldade": 2,
-    "ingredientes": [
-      "folhas de vinagreira",
-      "gergelim",
-      "camarão seco",
-      "pimenta"
-    ],
-    "modo_preparo": [
-      "Pique as folhas",
-      "Misture com gergelim e camarão",
-      "Tempere"
-    ],
-    "dica_chef": "Base da cozinha maranhense",
-    "harmonizacao": "Acompanha arroz e peixes",
-    "imagem": "img/receita_035.svg"
-  },
-  {
-    "id": 36,
-    "nome": "Carne de Sol com Macaxeira",
-    "regiao": "Nordeste",
-    "estado": "PB",
-    "genero": "Pratos Principais",
-    "pagina": 89,
-    "tempo_minutos": 50,
-    "porcoes": 4,
-    "dificuldade": 1,
-    "ingredientes": [
-      "600g de carne de sol",
-      "1kg de macaxeira",
-      "manteiga de garrafa"
-    ],
-    "modo_preparo": [
-      "Dessalgue e frite a carne",
-      "Cozinhe a macaxeira",
-      "Sirva com manteiga"
-    ],
-    "dica_chef": "Manteiga de garrafa é essencial",
-    "harmonizacao": "Baião e salada",
-    "imagem": "img/receita_036.svg"
-  },
-  {
-    "id": 37,
-    "nome": "Sequilhos",
-    "regiao": "Nordeste",
-    "estado": "PB",
-    "genero": "Sobremesas",
-    "pagina": 91,
-    "tempo_minutos": 40,
-    "porcoes": 20,
-    "dificuldade": 1,
-    "ingredientes": [
-      "500g de polvilho",
-      "200g de açúcar",
-      "ovos e manteiga"
-    ],
-    "modo_preparo": [
-      "Misture até dar ponto",
-      "Modele",
-      "Asse por 15 min"
-    ],
-    "dica_chef": "Derretem na boca",
-    "harmonizacao": "Café ou chá",
-    "imagem": "img/receita_037.svg"
-  },
-  {
-    "id": 38,
-    "nome": "Camarão na Moranga",
-    "regiao": "Nordeste",
-    "estado": "RN",
-    "genero": "Pratos Principais",
-    "pagina": 93,
-    "tempo_minutos": 70,
-    "porcoes": 6,
-    "dificuldade": 2,
-    "ingredientes": [
-      "1 moranga",
-      "500g de camarão",
-      "200ml de leite de coco",
-      "requeijão"
-    ],
-    "modo_preparo": [
-      "Asse a moranga",
-      "Refogue o camarão com coco",
-      "Recheie e gratine"
-    ],
-    "dica_chef": "Apresentação impressiona",
-    "harmonizacao": "Arroz e salada",
-    "imagem": "img/receita_038.svg"
-  },
-  {
-    "id": 39,
-    "nome": "Paçoca Potiguar",
-    "regiao": "Nordeste",
-    "estado": "RN",
-    "genero": "Lanches / Salgados",
-    "pagina": 95,
-    "tempo_minutos": 35,
-    "porcoes": 6,
-    "dificuldade": 1,
-    "ingredientes": [
-      "500g de carne seca",
-      "farinha",
-      "cebola e manteiga"
-    ],
-    "modo_preparo": [
-      "Desfie e refogue a carne",
-      "Misture na farinha"
-    ],
-    "dica_chef": "Sirva com manteiga de garrafa",
-    "harmonizacao": "Café ou suco",
-    "imagem": "img/receita_039.svg"
-  },
-  {
-    "id": 40,
-    "nome": "Sururu de Capote",
-    "regiao": "Nordeste",
-    "estado": "AL",
-    "genero": "Pratos Principais",
-    "pagina": 97,
-    "tempo_minutos": 40,
-    "porcoes": 4,
-    "dificuldade": 2,
-    "ingredientes": [
-      "1kg de sururu",
-      "leite de coco",
-      "pimentão, tomate e coentro"
-    ],
-    "modo_preparo": [
-      "Refogue os temperos",
-      "Junte o sururu e o coco",
-      "Cozinhe por 10 min"
-    ],
-    "dica_chef": "Sururu limpo é fundamental",
-    "harmonizacao": "Arroz e farofa",
-    "imagem": "img/receita_040.svg"
-  },
-  {
-    "id": 41,
-    "nome": "Bolo de Goma",
-    "regiao": "Nordeste",
-    "estado": "AL",
-    "genero": "Sobremesas",
-    "pagina": 99,
-    "tempo_minutos": 50,
-    "porcoes": 8,
-    "dificuldade": 1,
-    "ingredientes": [
-      "500g de polvilho",
-      "leite de coco",
-      "açúcar e ovos"
-    ],
-    "modo_preparo": [
-      "Misture tudo",
-      "Asse por 35 min"
-    ],
-    "dica_chef": "Textura única de goma",
-    "harmonizacao": "Café ou chá",
-    "imagem": "img/receita_041.svg"
-  },
-  {
-    "id": 42,
-    "nome": "Moqueca Sergipana",
-    "regiao": "Nordeste",
-    "estado": "SE",
-    "genero": "Pratos Principais",
-    "pagina": 101,
-    "tempo_minutos": 45,
-    "porcoes": 4,
-    "dificuldade": 2,
-    "ingredientes": [
-      "600g de peixe",
-      "leite de coco",
-      "dendê",
-      "tomate e cebola"
-    ],
-    "modo_preparo": [
-      "Alterne camadas",
-      "Regue com coco e dendê",
-      "Cozinhe 25 min"
-    ],
-    "dica_chef": "Panela de barro dá o sabor",
-    "harmonizacao": "Arroz e pirão",
-    "imagem": "img/receita_042.svg"
-  },
-  {
-    "id": 43,
-    "nome": "Bolo de Milho Verde",
-    "regiao": "Nordeste",
-    "estado": "SE",
-    "genero": "Sobremesas",
-    "pagina": 103,
-    "tempo_minutos": 55,
-    "porcoes": 8,
-    "dificuldade": 1,
-    "ingredientes": [
-      "6 espigas de milho",
-      "leite de coco",
-      "açúcar e ovos"
-    ],
-    "modo_preparo": [
-      "Bata o milho com os demais",
-      "Asse por 40 min"
-    ],
-    "dica_chef": "Milho fresco é o segredo",
-    "harmonizacao": "Café ou quentão",
-    "imagem": "img/receita_043.svg"
-  },
-  {
-    "id": 44,
-    "nome": "Maria Isabel",
-    "regiao": "Nordeste",
-    "estado": "PI",
-    "genero": "Pratos Principais",
-    "pagina": 105,
-    "tempo_minutos": 55,
-    "porcoes": 6,
-    "dificuldade": 1,
-    "ingredientes": [
-      "500g de arroz",
-      "400g de carne seca",
-      "cebola e cheiro-verde"
-    ],
-    "modo_preparo": [
-      "Dessalgue e refogue a carne",
-      "Junte o arroz",
-      "Cozinhe junto"
-    ],
-    "dica_chef": "Arroz soltinho com carne",
-    "harmonizacao": "Baião e salada",
-    "imagem": "img/receita_044.svg"
-  },
-  {
-    "id": 45,
-    "nome": "Paçoca Piauiense",
-    "regiao": "Nordeste",
-    "estado": "PI",
-    "genero": "Lanches / Salgados",
-    "pagina": 107,
-    "tempo_minutos": 35,
-    "porcoes": 6,
-    "dificuldade": 1,
-    "ingredientes": [
-      "500g de carne seca",
-      "farinha",
-      "cebola e manteiga"
-    ],
-    "modo_preparo": [
-      "Desfie e refogue",
-      "Misture na farinha"
-    ],
-    "dica_chef": "Tradicional do sertão",
-    "harmonizacao": "Café ou suco",
-    "imagem": "img/receita_045.svg"
-  },
-  {
-    "id": 46,
     "nome": "Empadão Goiano",
     "regiao": "Centro-Oeste",
     "estado": "GO",
     "genero": "Pratos Principais",
-    "pagina": 109,
-    "tempo_minutos": 90,
-    "porcoes": 8,
-    "dificuldade": 2,
+    "tempo": "1 h 30 min (+ 1 h de gela)",
+    "porcoes": "8 porções",
+    "dificuldade": "Média",
     "ingredientes": [
-      "massa de trigo",
-      "frango desfiado",
-      "linguiça, ovos e azeitona",
-      "palmito"
+      "600 g de farinha de trigo",
+      "300 g de manteiga gelada em cubos",
+      "2 gemas",
+      "1 colher de chá de sal",
+      "100 ml de água gelada",
+      "400 g de frango cozido e desfiado",
+      "150 g de linguiça calabresa em cubos",
+      "100 g de queijo mussarela ralado",
+      "2 ovos cozidos em rodelas",
+      "50 g de azeitona verde picada",
+      "1 cebola picada",
+      "2 tomates picados",
+      "1 gema para pincelar"
     ],
-    "modo_preparo": [
-      "Prepare a massa",
-      "Recheie com frango e complementos",
-      "Cubra e asse"
+    "preparo": [
+      "Misture a farinha com a manteiga gelada com as pontas dos dedos até formar uma farofa grossa.",
+      "Junte as gemas, o sal e a água gelada aos poucos, sovando o mínimo possível, até formar uma massa lisa.",
+      "Divida a massa em duas partes, uma maior que a outra, embrulhe e gele por 1 hora.",
+      "Refogue a cebola e o tomate até formar um molho, junte o frango desfiado e a linguiça e cozinhe por 10 minutos. Deixe esfriar.",
+      "Forre uma forma de fundo removível com a parte maior da massa, cobrindo o fundo e as laterais.",
+      "Espalhe o recheio de frango, os ovos cozidos, a azeitona e o queijo ralado por cima.",
+      "Cubra com a segunda parte da massa aberta, feche as bordas apertando com os dedos e pincele com a gema.",
+      "Asse em forno preaquecido a 180 °C por 45 minutos, até dourar por igual."
     ],
-    "dica_chef": "Recheio bem temperado",
-    "harmonizacao": "Salada e arroz",
-    "imagem": "img/receita_046.svg"
+    "dica": "Não pule o descanso da massa na geladeira -- é o que evita que ela encolha e rache no forno.",
+    "harmonizacao": "Salada verde simples para equilibrar a massa amanteigada.",
+    "imagem": ""
   },
   {
-    "id": 47,
-    "nome": "Pamonha",
-    "regiao": "Centro-Oeste",
-    "estado": "GO",
-    "genero": "Lanches / Salgados",
-    "pagina": 111,
-    "tempo_minutos": 70,
-    "porcoes": 10,
-    "dificuldade": 2,
-    "ingredientes": [
-      "12 espigas de milho",
-      "leite de coco ou água",
-      "açúcar e sal"
-    ],
-    "modo_preparo": [
-      "Rale o milho",
-      "Misture",
-      "Embale na palha",
-      "Cozinhe por 40 min"
-    ],
-    "dica_chef": "Pamonha doce ou salgada",
-    "harmonizacao": "Café ou chá",
-    "imagem": "img/receita_047.svg"
-  },
-  {
-    "id": 48,
-    "nome": "Galinhada Goiana",
-    "regiao": "Centro-Oeste",
-    "estado": "GO",
-    "genero": "Pratos Principais",
-    "pagina": 113,
-    "tempo_minutos": 60,
-    "porcoes": 6,
-    "dificuldade": 1,
-    "ingredientes": [
-      "1 frango",
-      "arroz",
-      "pequi",
-      "açafrão e cebola"
-    ],
-    "modo_preparo": [
-      "Refogue o frango",
-      "Junte arroz e pequi",
-      "Cozinhe"
-    ],
-    "dica_chef": "Pequi é obrigatório",
-    "harmonizacao": "Salada e farofa",
-    "imagem": "img/receita_048.svg"
-  },
-  {
-    "id": 49,
-    "nome": "Arroz com Pequi",
-    "regiao": "Centro-Oeste",
-    "estado": "GO",
-    "genero": "Pratos Principais",
-    "pagina": 115,
-    "tempo_minutos": 50,
-    "porcoes": 6,
-    "dificuldade": 1,
-    "ingredientes": [
-      "arroz",
-      "pequi",
-      "cebola e açafrão"
-    ],
-    "modo_preparo": [
-      "Refogue o pequi",
-      "Junte o arroz",
-      "Cozinhe"
-    ],
-    "dica_chef": "Cuidado com os caroços do pequi",
-    "harmonizacao": "Frango caipira",
-    "imagem": "img/receita_049.svg"
-  },
-  {
-    "id": 50,
-    "nome": "Curau Goiano",
-    "regiao": "Centro-Oeste",
-    "estado": "GO",
-    "genero": "Sobremesas",
-    "pagina": 117,
-    "tempo_minutos": 40,
-    "porcoes": 8,
-    "dificuldade": 1,
-    "ingredientes": [
-      "8 espigas de milho",
-      "leite",
-      "açúcar e canela"
-    ],
-    "modo_preparo": [
-      "Bata o milho",
-      "Cozinhe até engrossar",
-      "Sirva com canela"
-    ],
-    "dica_chef": "Canela por cima",
-    "harmonizacao": "Café ou chá",
-    "imagem": "img/receita_050.svg"
-  },
-  {
-    "id": 51,
-    "nome": "Pacu Assado",
-    "regiao": "Centro-Oeste",
-    "estado": "MT",
-    "genero": "Pratos Principais",
-    "pagina": 119,
-    "tempo_minutos": 60,
-    "porcoes": 4,
-    "dificuldade": 1,
-    "ingredientes": [
-      "1 pacu inteiro",
-      "limão, alho e sal",
-      "tomate e cebola"
-    ],
-    "modo_preparo": [
-      "Tempere o pacu",
-      "Asse por 40 min"
-    ],
-    "dica_chef": "Peixe de rio saboroso",
-    "harmonizacao": "Arroz e farofa",
-    "imagem": "img/receita_051.svg"
-  },
-  {
-    "id": 52,
-    "nome": "Mojica de Pintado",
-    "regiao": "Centro-Oeste",
-    "estado": "MT",
-    "genero": "Pratos Principais",
-    "pagina": 121,
-    "tempo_minutos": 70,
-    "porcoes": 6,
-    "dificuldade": 2,
-    "ingredientes": [
-      "1kg de pintado",
-      "mandioca",
-      "tomate e pimentão",
-      "coentro"
-    ],
-    "modo_preparo": [
-      "Cozinhe a mandioca",
-      "Junte o peixe",
-      "Apure o caldo"
-    ],
-    "dica_chef": "Caldo grosso de mandioca",
-    "harmonizacao": "Arroz branco",
-    "imagem": "img/receita_052.svg"
-  },
-  {
-    "id": 53,
-    "nome": "Farofa de Banana da Terra",
-    "regiao": "Centro-Oeste",
-    "estado": "MT",
-    "genero": "Acompanhamentos",
-    "pagina": 123,
-    "tempo_minutos": 20,
-    "porcoes": 6,
-    "dificuldade": 1,
-    "ingredientes": [
-      "farinha de mandioca",
-      "banana-da-terra",
-      "manteiga e cebola"
-    ],
-    "modo_preparo": [
-      "Frite a banana",
-      "Refogue cebola",
-      "Junte a farinha"
-    ],
-    "dica_chef": "Doce e salgado juntos",
-    "harmonizacao": "Carnes e peixes",
-    "imagem": "img/receita_053.svg"
-  },
-  {
-    "id": 54,
-    "nome": "Bolo de Arroz Mato-grossense",
-    "regiao": "Centro-Oeste",
-    "estado": "MT",
-    "genero": "Massas e Pães",
-    "pagina": 125,
-    "tempo_minutos": 50,
-    "porcoes": 8,
-    "dificuldade": 1,
-    "ingredientes": [
-      "arroz cozido",
-      "ovos",
-      "queijo",
-      "leite"
-    ],
-    "modo_preparo": [
-      "Bata tudo",
-      "Asse por 35 min"
-    ],
-    "dica_chef": "Bolo salgado tradicional",
-    "harmonizacao": "Café ou chá",
-    "imagem": "img/receita_054.svg"
-  },
-  {
-    "id": 55,
-    "nome": "Arroz Carreteiro",
-    "regiao": "Centro-Oeste",
-    "estado": "MS",
-    "genero": "Pratos Principais",
-    "pagina": 127,
-    "tempo_minutos": 50,
-    "porcoes": 6,
-    "dificuldade": 1,
-    "ingredientes": [
-      "arroz",
-      "carne seca",
-      "cebola e cheiro-verde"
-    ],
-    "modo_preparo": [
-      "Refogue a carne",
-      "Junte o arroz",
-      "Cozinhe"
-    ],
-    "dica_chef": "Prato dos tropeiros",
-    "harmonizacao": "Feijão e salada",
-    "imagem": "img/receita_055.svg"
-  },
-  {
-    "id": 56,
-    "nome": "Pacu com Banana",
-    "regiao": "Centro-Oeste",
-    "estado": "MS",
-    "genero": "Pratos Principais",
-    "pagina": 129,
-    "tempo_minutos": 65,
-    "porcoes": 4,
-    "dificuldade": 2,
-    "ingredientes": [
-      "pacu",
-      "banana-da-terra",
-      "tomate e cebola"
-    ],
-    "modo_preparo": [
-      "Asse o pacu com banana",
-      "Regue com molho"
-    ],
-    "dica_chef": "Combinação regional",
-    "harmonizacao": "Arroz e farofa",
-    "imagem": "img/receita_056.svg"
-  },
-  {
-    "id": 57,
     "nome": "Sopa Paraguaia",
     "regiao": "Centro-Oeste",
     "estado": "MS",
-    "genero": "Massas e Pães",
-    "pagina": 131,
-    "tempo_minutos": 60,
-    "porcoes": 8,
-    "dificuldade": 1,
+    "genero": "Acompanhamentos",
+    "tempo": "1 h",
+    "porcoes": "10 porções",
+    "dificuldade": "Fácil",
     "ingredientes": [
-      "milho verde",
-      "queijo",
-      "ovos",
-      "cebola"
+      "500 g de fubá mimoso",
+      "300 g de queijo minas curado ralado",
+      "1 cebola grande picada",
+      "3 colheres de sopa de manteiga",
+      "4 ovos grandes",
+      "500 ml de leite integral",
+      "1 colher de sopa de fermento em pó",
+      "Sal a gosto"
     ],
-    "modo_preparo": [
-      "Bata o milho",
-      "Misture queijo e ovos",
-      "Asse"
+    "preparo": [
+      "Refogue a cebola na manteiga até ficar bem macia e transparente, sem dourar. Reserve e deixe esfriar.",
+      "Bata os ovos com o leite até misturar bem.",
+      "Junte o fubá, o queijo ralado, a cebola refogada e o sal, misturando até formar uma massa cremosa.",
+      "Adicione o fermento por último e misture delicadamente.",
+      "Despeje a massa em uma forma untada e enfarinhada.",
+      "Asse em forno preaquecido a 200 °C por 35 minutos, até dourar por cima e firmar no centro.",
+      "Deixe amornar por 10 minutos antes de cortar em quadrados."
     ],
-    "dica_chef": "É um bolo salgado, não sopa",
-    "harmonizacao": "Salada e chimarrão",
-    "imagem": "img/receita_057.svg"
+    "dica": "Apesar do nome, não é sopa nem é paraguaia de origem exclusiva -- é um bolo salgado de fubá e queijo, tradicional na fronteira com o Paraguai.",
+    "harmonizacao": "Churrasco ou uma feijoada -- é acompanhamento clássico de churrascaria no Centro-Oeste.",
+    "imagem": ""
   },
   {
-    "id": 58,
-    "nome": "Tereré",
-    "regiao": "Centro-Oeste",
-    "estado": "MS",
-    "genero": "Bebidas",
-    "pagina": 133,
-    "tempo_minutos": 10,
-    "porcoes": 4,
-    "dificuldade": 1,
-    "ingredientes": [
-      "erva-mate",
-      "água gelada",
-      "gelo",
-      "limão ou hortelã"
-    ],
-    "modo_preparo": [
-      "Coloque a erva na guampa",
-      "Despeje água gelada",
-      "Sirva com bomba"
-    ],
-    "dica_chef": "Bebida símbolo do MS",
-    "harmonizacao": "Acompanha churrasco",
-    "imagem": "img/receita_058.svg"
-  },
-  {
-    "id": 59,
-    "nome": "Peixe na Brasa",
-    "regiao": "Centro-Oeste",
-    "estado": "DF",
-    "genero": "Pratos Principais",
-    "pagina": 135,
-    "tempo_minutos": 45,
-    "porcoes": 4,
-    "dificuldade": 1,
-    "ingredientes": [
-      "peixe inteiro",
-      "limão, alho e sal"
-    ],
-    "modo_preparo": [
-      "Tempere",
-      "Asse na brasa por 25 min"
-    ],
-    "dica_chef": "Peixe fresco",
-    "harmonizacao": "Arroz e vinagrete",
-    "imagem": "img/receita_059.svg"
-  },
-  {
-    "id": 60,
-    "nome": "Bolo de Cenoura com Chocolate",
-    "regiao": "Centro-Oeste",
-    "estado": "DF",
-    "genero": "Sobremesas",
-    "pagina": 137,
-    "tempo_minutos": 55,
-    "porcoes": 10,
-    "dificuldade": 1,
-    "ingredientes": [
-      "3 cenouras",
-      "ovos",
-      "óleo",
-      "farinha e açúcar",
-      "chocolate"
-    ],
-    "modo_preparo": [
-      "Bata cenoura com ovos e óleo",
-      "Misture secos",
-      "Asse",
-      "Cubra com chocolate"
-    ],
-    "dica_chef": "Cobertura grossa",
-    "harmonizacao": "Café ou leite",
-    "imagem": "img/receita_060.svg"
-  },
-  {
-    "id": 61,
     "nome": "Pão de Queijo",
     "regiao": "Sudeste",
     "estado": "MG",
     "genero": "Massas e Pães",
-    "pagina": 139,
-    "tempo_minutos": 45,
-    "porcoes": 20,
-    "dificuldade": 1,
+    "tempo": "45 min",
+    "porcoes": "30 unidades",
+    "dificuldade": "Fácil",
     "ingredientes": [
-      "500g de polvilho",
-      "200ml de leite",
-      "queijo minas",
-      "ovos e óleo"
+      "500 g de polvilho azedo",
+      "250 ml de leite integral",
+      "100 ml de óleo",
+      "1 colher de chá de sal",
+      "2 ovos grandes",
+      "250 g de queijo minas meia-cura ralado grosso"
     ],
-    "modo_preparo": [
-      "Escalde o polvilho",
-      "Junte queijo e ovos",
-      "Modele",
-      "Asse"
+    "preparo": [
+      "Aqueça o forno a 200 °C e leve o leite, o óleo e o sal ao fogo até levantar fervura completa.",
+      "Despeje o líquido fervendo sobre o polvilho e misture com uma colher até formar uma massa grumosa.",
+      "Espere a massa amornar por 10 minutos, até dar para encostar a mão.",
+      "Sove a massa acrescentando os ovos um a um, até incorporar completamente.",
+      "Junte o queijo ralado e sove até a massa ficar lisa e soltar das mãos.",
+      "Modele bolinhas de 30 g e distribua na assadeira com 3 cm entre elas.",
+      "Asse por 20 a 25 minutos, até crescerem e dourarem levemente."
     ],
-    "dica_chef": "Queijo minas dá o sabor",
-    "harmonizacao": "Café coado",
-    "imagem": "img/receita_061.svg"
+    "dica": "Polvilho doce dá um pão de queijo mais liso e macio; o azedo dá casca crocante e miolo oco. Meio a meio é o equilíbrio da maioria das casas mineiras.",
+    "harmonizacao": "Café coado forte, sem açúcar.",
+    "imagem": ""
   },
   {
-    "id": 62,
     "nome": "Feijão Tropeiro",
     "regiao": "Sudeste",
     "estado": "MG",
     "genero": "Pratos Principais",
-    "pagina": 141,
-    "tempo_minutos": 50,
-    "porcoes": 6,
-    "dificuldade": 1,
+    "tempo": "50 min (usando feijão já cozido)",
+    "porcoes": "6 porções",
+    "dificuldade": "Fácil",
     "ingredientes": [
-      "feijão cozido",
-      "farinha",
-      "bacon e linguiça",
-      "ovos e couve"
+      "500 g de feijão carioca cozido e escorrido",
+      "200 g de bacon em cubos pequenos",
+      "200 g de linguiça calabresa em rodelas",
+      "3 ovos",
+      "1 cebola grande picada",
+      "4 dentes de alho amassados",
+      "200 g de farinha de mandioca torrada",
+      "1 maço de couve fatiada bem fina",
+      "2 colheres de sopa de óleo",
+      "Sal a gosto"
     ],
-    "modo_preparo": [
-      "Refogue bacon e linguiça",
-      "Junte feijão e farinha",
-      "Finalize com ovos e couve"
+    "preparo": [
+      "Frite o bacon em fogo médio até soltar a gordura e ficar crocante. Retire e reserve.",
+      "Na mesma gordura, doure a linguiça até as rodelas ficarem firmes. Retire e reserve.",
+      "Frite a couve fatiada rápido no óleo quente, só até murchar e ficar crocante nas bordas. Reserve.",
+      "Refogue a cebola e o alho na gordura restante até dourar.",
+      "Frite os ovos mexidos na mesma panela, quebrando em pedaços grandes. Reserve.",
+      "Junte o feijão escorrido à panela e refogue por 5 minutos, amassando levemente algumas grãos.",
+      "Volte o bacon, a linguiça e os ovos à panela e misture.",
+      "Acrescente a farinha de mandioca aos poucos, mexendo sempre, até dar liga sem empapar.",
+      "Finalize com a couve crocante por cima e acerte o sal."
     ],
-    "dica_chef": "Farinha soltinha",
-    "harmonizacao": "Arroz e torresmo",
-    "imagem": "img/receita_062.svg"
+    "dica": "Adicione a farinha fora do fogo e aos poucos -- farinha demais deixa o prato seco e arenoso.",
+    "harmonizacao": "Torresmo à parte e um vinho tinto leve.",
+    "imagem": ""
   },
   {
-    "id": 63,
-    "nome": "Frango com Quiabo",
-    "regiao": "Sudeste",
-    "estado": "MG",
-    "genero": "Pratos Principais",
-    "pagina": 143,
-    "tempo_minutos": 55,
-    "porcoes": 6,
-    "dificuldade": 1,
-    "ingredientes": [
-      "1 frango",
-      "quiabo",
-      "cebola e alho"
-    ],
-    "modo_preparo": [
-      "Refogue o frango",
-      "Junte o quiabo",
-      "Cozinhe até amaciar"
-    ],
-    "dica_chef": "Quiabo sem baba",
-    "harmonizacao": "Angu e arroz",
-    "imagem": "img/receita_063.svg"
-  },
-  {
-    "id": 64,
-    "nome": "Tutu de Feijão",
-    "regiao": "Sudeste",
-    "estado": "MG",
-    "genero": "Pratos Principais",
-    "pagina": 145,
-    "tempo_minutos": 45,
-    "porcoes": 6,
-    "dificuldade": 1,
-    "ingredientes": [
-      "feijão cozido",
-      "farinha de mandioca",
-      "bacon e ovos"
-    ],
-    "modo_preparo": [
-      "Bata o feijão",
-      "Engrosse com farinha",
-      "Sirva com bacon e ovos"
-    ],
-    "dica_chef": "Creme liso",
-    "harmonizacao": "Arroz e couve",
-    "imagem": "img/receita_064.svg"
-  },
-  {
-    "id": 65,
-    "nome": "Canjiquinha",
-    "regiao": "Sudeste",
-    "estado": "MG",
-    "genero": "Sopas e Caldos",
-    "pagina": 147,
-    "tempo_minutos": 50,
-    "porcoes": 6,
-    "dificuldade": 1,
-    "ingredientes": [
-      "milho para canjiquinha",
-      "costelinha",
-      "cebola e cheiro-verde"
-    ],
-    "modo_preparo": [
-      "Cozinhe o milho",
-      "Junte a costelinha",
-      "Apure"
-    ],
-    "dica_chef": "Sopa encorpada",
-    "harmonizacao": "Couve e pimenta",
-    "imagem": "img/receita_065.svg"
-  },
-  {
-    "id": 66,
-    "nome": "Doce de Leite",
-    "regiao": "Sudeste",
-    "estado": "MG",
-    "genero": "Conservas e Molhos",
-    "pagina": 149,
-    "tempo_minutos": 90,
-    "porcoes": 10,
-    "dificuldade": 1,
-    "ingredientes": [
-      "2L de leite",
-      "500g de açúcar"
-    ],
-    "modo_preparo": [
-      "Cozinhe leite e açúcar mexendo até dar ponto"
-    ],
-    "dica_chef": "Paciência e mexer sempre",
-    "harmonizacao": "Queijo minas",
-    "imagem": "img/receita_066.svg"
-  },
-  {
-    "id": 67,
-    "nome": "Ora-pro-nóbis",
-    "regiao": "Sudeste",
-    "estado": "MG",
-    "genero": "Pratos Principais",
-    "pagina": 151,
-    "tempo_minutos": 40,
-    "porcoes": 4,
-    "dificuldade": 1,
-    "ingredientes": [
-      "folhas de ora-pro-nóbis",
-      "frango ou costelinha",
-      "alho e cebola"
-    ],
-    "modo_preparo": [
-      "Refogue a carne",
-      "Junte as folhas",
-      "Cozinhe rápido"
-    ],
-    "dica_chef": "Folhas ricas em proteína",
-    "harmonizacao": "Angu e arroz",
-    "imagem": "img/receita_067.svg"
-  },
-  {
-    "id": 68,
     "nome": "Virado à Paulista",
     "regiao": "Sudeste",
     "estado": "SP",
     "genero": "Pratos Principais",
-    "pagina": 153,
-    "tempo_minutos": 55,
-    "porcoes": 4,
-    "dificuldade": 2,
+    "tempo": "1 h (usando feijão já cozido)",
+    "porcoes": "6 porções",
+    "dificuldade": "Média",
     "ingredientes": [
-      "feijão",
-      "farinha",
-      "couve",
-      "ovo frito",
-      "banana e torresmo"
+      "600 g de feijão carioca cozido com caldo",
+      "200 g de farinha de milho (farinha biju ou fubá)",
+      "6 bisteca suína",
+      "4 ovos",
+      "1 maço de couve fatiada fina",
+      "2 bananas-da-terra maduras",
+      "1 cebola picada",
+      "3 dentes de alho amassados",
+      "3 colheres de sopa de óleo",
+      "Sal a gosto"
     ],
-    "modo_preparo": [
-      "Prepare o feijão engrossado",
-      "Frite ovos e banana",
-      "Monte o prato"
+    "preparo": [
+      "Tempere as bistecas com sal e alho e frite em óleo quente até dourar dos dois lados. Reserve.",
+      "Corte as bananas ao meio no sentido do comprimento e frite na mesma frigideira até dourar. Reserve.",
+      "Frite a couve rápido no óleo quente até murchar. Reserve.",
+      "Frite os ovos com a gema mole e reserve.",
+      "Refogue a cebola e o alho restante, junte o feijão com o caldo e deixe reduzir um pouco, amassando parte dos grãos.",
+      "Polvilhe a farinha de milho aos poucos sobre o feijão quente, mexendo sem parar, até formar uma farofa úmida que solta da panela, e acerte o sal do virado.",
+      "Monte o prato com o virado, a bisteca, o ovo frito, a banana e a couve, todos separados no prato."
     ],
-    "dica_chef": "Prato completo paulista",
-    "harmonizacao": "Arroz e bisteca",
-    "imagem": "img/receita_068.svg"
+    "dica": "O virado tem que ficar úmido, quase cremoso -- se secar demais, volte um pouco de caldo de feijão.",
+    "harmonizacao": "Torresmo e uma cerveja pilsen gelada.",
+    "imagem": ""
   },
   {
-    "id": 69,
-    "nome": "Cuscuz Paulista",
+    "nome": "Frango com Quiabo",
     "regiao": "Sudeste",
-    "estado": "SP",
+    "estado": "MG",
     "genero": "Pratos Principais",
-    "pagina": 155,
-    "tempo_minutos": 50,
-    "porcoes": 8,
-    "dificuldade": 1,
+    "tempo": "1 h",
+    "porcoes": "6 porções",
+    "dificuldade": "Fácil",
     "ingredientes": [
-      "farinha de milho",
-      "sardinha ou frango",
-      "tomate, ervilha e ovos"
+      "1,2 kg de frango caipira em pedaços",
+      "500 g de quiabo cortado em rodelas",
+      "2 limões espremidos",
+      "1 cebola grande picada",
+      "5 dentes de alho amassados",
+      "2 tomates picados",
+      "3 colheres de sopa de óleo",
+      "2 colheres de sopa de vinagre",
+      "1 maço de cheiro-verde picado",
+      "Sal a gosto"
     ],
-    "modo_preparo": [
-      "Refogue o recheio",
-      "Misture com farinha",
-      "Modele na forma"
+    "preparo": [
+      "Tempere o frango com metade do alho, sal e suco de limão e deixe marinar por 20 minutos.",
+      "Regue o quiabo cortado com o vinagre e deixe descansar por 10 minutos -- isso reduz a baba na hora de refogar.",
+      "Escorra o quiabo, seque bem e frite em uma frigideira à parte, sem mexer muito, até dourar levemente. Reserve.",
+      "Doure o frango no óleo quente, em levas, até a pele ficar dourada. Reserve.",
+      "Na mesma panela, refogue a cebola, o alho restante e o tomate até formar um molho encorpado.",
+      "Volte o frango à panela, cubra parcialmente com água e cozinhe tampado em fogo baixo por 30 minutos, até a carne ficar macía.",
+      "Junte o quiabo dourado nos últimos 8 minutos, só para incorporar sem desmanchar.",
+      "Finalize com cheiro-verde e acerte o sal."
     ],
-    "dica_chef": "Decore com ovos e tomate",
-    "harmonizacao": "Salada",
-    "imagem": "img/receita_069.svg"
+    "dica": "Fritar o quiabo separado antes de juntar ao molho é o segredo para não empapar o prato de baba.",
+    "harmonizacao": "Arroz branco e um pouco de pimenta biquinho à parte.",
+    "imagem": ""
   },
   {
-    "id": 70,
-    "nome": "Pastel de Feira",
-    "regiao": "Sudeste",
-    "estado": "SP",
-    "genero": "Lanches / Salgados",
-    "pagina": 157,
-    "tempo_minutos": 40,
-    "porcoes": 12,
-    "dificuldade": 2,
-    "ingredientes": [
-      "massa de pastel",
-      "queijo, carne ou pizza",
-      "óleo para fritar"
-    ],
-    "modo_preparo": [
-      "Recheie",
-      "Feche",
-      "Frite até dourar"
-    ],
-    "dica_chef": "Massa crocante",
-    "harmonizacao": "Caldo de cana",
-    "imagem": "img/receita_070.svg"
-  },
-  {
-    "id": 71,
-    "nome": "Sopa de Cebola",
-    "regiao": "Sudeste",
-    "estado": "SP",
-    "genero": "Sopas e Caldos",
-    "pagina": 159,
-    "tempo_minutos": 40,
-    "porcoes": 4,
-    "dificuldade": 1,
-    "ingredientes": [
-      "4 cebolas",
-      "caldo de carne",
-      "farinha",
-      "queijo e pão"
-    ],
-    "modo_preparo": [
-      "Caramelize as cebolas",
-      "Junte o caldo",
-      "Gratine com pão e queijo"
-    ],
-    "dica_chef": "Cebola bem dourada",
-    "harmonizacao": "Pão francês",
-    "imagem": "img/receita_071.svg"
-  },
-  {
-    "id": 72,
-    "nome": "Bolinho de Bacalhau",
-    "regiao": "Sudeste",
-    "estado": "SP",
-    "genero": "Entradas / Petiscos",
-    "pagina": 161,
-    "tempo_minutos": 50,
-    "porcoes": 20,
-    "dificuldade": 2,
-    "ingredientes": [
-      "500g de bacalhau",
-      "batata",
-      "ovos",
-      "cebola e salsinha"
-    ],
-    "modo_preparo": [
-      "Dessalgue e desfie",
-      "Misture com batata",
-      "Modele",
-      "Frite"
-    ],
-    "dica_chef": "Dessalgue bem o bacalhau",
-    "harmonizacao": "Molho de pimenta e limão",
-    "imagem": "img/receita_072.svg"
-  },
-  {
-    "id": 73,
-    "nome": "Bolo de Fubá Cremoso",
-    "regiao": "Sudeste",
-    "estado": "SP",
-    "genero": "Sobremesas",
-    "pagina": 163,
-    "tempo_minutos": 55,
-    "porcoes": 10,
-    "dificuldade": 1,
-    "ingredientes": [
-      "fubá",
-      "leite",
-      "açúcar",
-      "ovos e queijo"
-    ],
-    "modo_preparo": [
-      "Bata tudo",
-      "Asse até dourar"
-    ],
-    "dica_chef": "Fica cremoso no centro",
-    "harmonizacao": "Café ou chá",
-    "imagem": "img/receita_073.svg"
-  },
-  {
-    "id": 74,
-    "nome": "Feijoada",
-    "regiao": "Sudeste",
-    "estado": "RJ",
-    "genero": "Pratos Principais",
-    "pagina": 165,
-    "tempo_minutos": 180,
-    "porcoes": 10,
-    "dificuldade": 3,
-    "ingredientes": [
-      "feijão preto",
-      "carnes salgadas",
-      "linguiça, costela e paio",
-      "couve, laranja e farinha"
-    ],
-    "modo_preparo": [
-      "Dessalgue as carnes",
-      "Cozinhe feijão com carnes por 3h",
-      "Sirva com couve, laranja e farofa"
-    ],
-    "dica_chef": "Prato nacional",
-    "harmonizacao": "Caipirinha e arroz",
-    "imagem": "img/receita_074.svg"
-  },
-  {
-    "id": 75,
-    "nome": "Biscoito Globo",
-    "regiao": "Sudeste",
-    "estado": "RJ",
-    "genero": "Lanches / Salgados",
-    "pagina": 167,
-    "tempo_minutos": 40,
-    "porcoes": 20,
-    "dificuldade": 1,
-    "ingredientes": [
-      "polvilho",
-      "leite",
-      "ovos",
-      "queijo"
-    ],
-    "modo_preparo": [
-      "Misture",
-      "Modele",
-      "Asse até ficar leve"
-    ],
-    "dica_chef": "Clássico das praias cariocas",
-    "harmonizacao": "Mate gelado",
-    "imagem": "img/receita_075.svg"
-  },
-  {
-    "id": 76,
-    "nome": "Mate com Limão",
-    "regiao": "Sudeste",
-    "estado": "RJ",
-    "genero": "Bebidas",
-    "pagina": 169,
-    "tempo_minutos": 10,
-    "porcoes": 4,
-    "dificuldade": 1,
-    "ingredientes": [
-      "chá mate gelado",
-      "limão",
-      "gelo",
-      "açúcar"
-    ],
-    "modo_preparo": [
-      "Prepare o mate",
-      "Bata com limão e gelo"
-    ],
-    "dica_chef": "Refrescante carioca",
-    "harmonizacao": "Acompanha biscoito Globo",
-    "imagem": "img/receita_076.svg"
-  },
-  {
-    "id": 77,
-    "nome": "Filé à Oswaldo Aranha",
-    "regiao": "Sudeste",
-    "estado": "RJ",
-    "genero": "Pratos Principais",
-    "pagina": 171,
-    "tempo_minutos": 35,
-    "porcoes": 4,
-    "dificuldade": 2,
-    "ingredientes": [
-      "filé mignon",
-      "alho frito",
-      "batata portuguesa",
-      "farofa"
-    ],
-    "modo_preparo": [
-      "Frite o filé",
-      "Cubra com alho",
-      "Sirva com batatas e farofa"
-    ],
-    "dica_chef": "Alho dourado por cima",
-    "harmonizacao": "Arroz e salada",
-    "imagem": "img/receita_077.svg"
-  },
-  {
-    "id": 78,
-    "nome": "Cocada de Forno",
-    "regiao": "Sudeste",
-    "estado": "RJ",
-    "genero": "Sobremesas",
-    "pagina": 173,
-    "tempo_minutos": 50,
-    "porcoes": 12,
-    "dificuldade": 1,
-    "ingredientes": [
-      "coco ralado",
-      "leite condensado",
-      "ovos"
-    ],
-    "modo_preparo": [
-      "Misture",
-      "Asse até dourar"
-    ],
-    "dica_chef": "Crocante por fora",
-    "harmonizacao": "Café ou sorvete",
-    "imagem": "img/receita_078.svg"
-  },
-  {
-    "id": 79,
-    "nome": "Sopa Leão Veloso",
-    "regiao": "Sudeste",
-    "estado": "RJ",
-    "genero": "Sopas e Caldos",
-    "pagina": 175,
-    "tempo_minutos": 60,
-    "porcoes": 6,
-    "dificuldade": 2,
-    "ingredientes": [
-      "peixes e frutos do mar",
-      "tomate",
-      "cebola e coentro"
-    ],
-    "modo_preparo": [
-      "Cozinhe os frutos do mar",
-      "Bata parte",
-      "Apure o caldo"
-    ],
-    "dica_chef": "Sopa rica carioca",
-    "harmonizacao": "Pão e azeite",
-    "imagem": "img/receita_079.svg"
-  },
-  {
-    "id": 80,
-    "nome": "Moqueca Capixaba",
-    "regiao": "Sudeste",
-    "estado": "ES",
-    "genero": "Pratos Principais",
-    "pagina": 177,
-    "tempo_minutos": 45,
-    "porcoes": 4,
-    "dificuldade": 2,
-    "ingredientes": [
-      "600g de peixe",
-      "urucum",
-      "tomate, cebola e coentro",
-      "azeite de oliva"
-    ],
-    "modo_preparo": [
-      "Tempere com urucum",
-      "Cozinhe em panela de barro sem dendê"
-    ],
-    "dica_chef": "Diferente da baiana: sem dendê",
-    "harmonizacao": "Arroz e pirão",
-    "imagem": "img/receita_080.svg"
-  },
-  {
-    "id": 81,
-    "nome": "Torta Capixaba",
-    "regiao": "Sudeste",
-    "estado": "ES",
-    "genero": "Pratos Principais",
-    "pagina": 179,
-    "tempo_minutos": 80,
-    "porcoes": 8,
-    "dificuldade": 3,
-    "ingredientes": [
-      "frutos do mar variados",
-      "palmito",
-      "ovos",
-      "azeite"
-    ],
-    "modo_preparo": [
-      "Refogue os frutos do mar",
-      "Monte a torta",
-      "Cubra com ovos",
-      "Gratine"
-    ],
-    "dica_chef": "Receita de família capixaba",
-    "harmonizacao": "Salada e arroz",
-    "imagem": "img/receita_081.svg"
-  },
-  {
-    "id": 82,
-    "nome": "Muma de Siri",
-    "regiao": "Sudeste",
-    "estado": "ES",
-    "genero": "Pratos Principais",
-    "pagina": 181,
-    "tempo_minutos": 50,
-    "porcoes": 6,
-    "dificuldade": 2,
-    "ingredientes": [
-      "carne de siri",
-      "tomate e cebola",
-      "pimentão e coentro"
-    ],
-    "modo_preparo": [
-      "Refogue os temperos",
-      "Junte o siri",
-      "Cozinhe rápido"
-    ],
-    "dica_chef": "Siri fresco",
-    "harmonizacao": "Arroz e farofa",
-    "imagem": "img/receita_082.svg"
-  },
-  {
-    "id": 83,
-    "nome": "Churrasco Gaúcho",
-    "regiao": "Sul",
-    "estado": "RS",
-    "genero": "Pratos Principais",
-    "pagina": 183,
-    "tempo_minutos": 120,
-    "porcoes": 10,
-    "dificuldade": 2,
-    "ingredientes": [
-      "costela, picanha e linguiça",
-      "sal grosso"
-    ],
-    "modo_preparo": [
-      "Tempere com sal grosso",
-      "Asse na brasa lentamente"
-    ],
-    "dica_chef": "Carne de qualidade e brasa forte",
-    "harmonizacao": "Chimarrão e salada",
-    "imagem": "img/receita_083.svg"
-  },
-  {
-    "id": 84,
-    "nome": "Galeto ao Primo Canto",
-    "regiao": "Sul",
-    "estado": "RS",
-    "genero": "Pratos Principais",
-    "pagina": 185,
-    "tempo_minutos": 60,
-    "porcoes": 4,
-    "dificuldade": 1,
-    "ingredientes": [
-      "galetos",
-      "alho e ervas",
-      "sal"
-    ],
-    "modo_preparo": [
-      "Tempere",
-      "Asse até dourar"
-    ],
-    "dica_chef": "Marinado de vinho dá sabor",
-    "harmonizacao": "Polenta e salada",
-    "imagem": "img/receita_084.svg"
-  },
-  {
-    "id": 85,
-    "nome": "Chimarrão",
-    "regiao": "Sul",
-    "estado": "RS",
-    "genero": "Bebidas",
-    "pagina": 187,
-    "tempo_minutos": 10,
-    "porcoes": 4,
-    "dificuldade": 1,
-    "ingredientes": [
-      "erva-mate",
-      "água quente"
-    ],
-    "modo_preparo": [
-      "Coloque a erva na cuia",
-      "Despeje água quente",
-      "Sirva com bomba"
-    ],
-    "dica_chef": "Símbolo gaúcho",
-    "harmonizacao": "Acompanha churrasco",
-    "imagem": "img/receita_085.svg"
-  },
-  {
-    "id": 86,
-    "nome": "Sagu com Creme",
-    "regiao": "Sul",
-    "estado": "RS",
-    "genero": "Sobremesas",
-    "pagina": 189,
-    "tempo_minutos": 50,
-    "porcoes": 8,
-    "dificuldade": 1,
-    "ingredientes": [
-      "sagu",
-      "vinho tinto",
-      "açúcar",
-      "creme de leite"
-    ],
-    "modo_preparo": [
-      "Cozinhe o sagu no vinho",
-      "Sirva com creme"
-    ],
-    "dica_chef": "Sobremesa colonial",
-    "harmonizacao": "Café ou chá",
-    "imagem": "img/receita_086.svg"
-  },
-  {
-    "id": 87,
-    "nome": "Pastelão",
-    "regiao": "Sul",
-    "estado": "RS",
-    "genero": "Lanches / Salgados",
-    "pagina": 191,
-    "tempo_minutos": 60,
-    "porcoes": 8,
-    "dificuldade": 1,
-    "ingredientes": [
-      "massa de trigo",
-      "carne moída",
-      "ovos e azeitona"
-    ],
-    "modo_preparo": [
-      "Recheie",
-      "Feche",
-      "Asse ou frite"
-    ],
-    "dica_chef": "Recheio bem temperado",
-    "harmonizacao": "Salada",
-    "imagem": "img/receita_087.svg"
-  },
-  {
-    "id": 88,
-    "nome": "Cuca",
-    "regiao": "Sul",
-    "estado": "RS",
-    "genero": "Massas e Pães",
-    "pagina": 193,
-    "tempo_minutos": 70,
-    "porcoes": 10,
-    "dificuldade": 1,
-    "ingredientes": [
-      "massa de trigo",
-      "banana ou goiabada",
-      "farofa doce"
-    ],
-    "modo_preparo": [
-      "Monte a massa",
-      "Cubra com frutas e farofa",
-      "Asse"
-    ],
-    "dica_chef": "Farofa crocante por cima",
-    "harmonizacao": "Café ou chá",
-    "imagem": "img/receita_088.svg"
-  },
-  {
-    "id": 89,
-    "nome": "Vaca Atolada",
-    "regiao": "Sul",
-    "estado": "RS",
-    "genero": "Sopas e Caldos",
-    "pagina": 195,
-    "tempo_minutos": 90,
-    "porcoes": 6,
-    "dificuldade": 2,
-    "ingredientes": [
-      "costela bovina",
-      "mandioca",
-      "cebola e cheiro-verde"
-    ],
-    "modo_preparo": [
-      "Cozinhe a costela",
-      "Junte a mandioca",
-      "Apure o caldo"
-    ],
-    "dica_chef": "Sopa encorpada de inverno",
-    "harmonizacao": "Pão e queijo",
-    "imagem": "img/receita_089.svg"
-  },
-  {
-    "id": 90,
-    "nome": "Marreco Recheado",
-    "regiao": "Sul",
-    "estado": "SC",
-    "genero": "Pratos Principais",
-    "pagina": 197,
-    "tempo_minutos": 120,
-    "porcoes": 8,
-    "dificuldade": 3,
-    "ingredientes": [
-      "1 marreco",
-      "farofa de miúdos",
-      "maçã e cebola"
-    ],
-    "modo_preparo": [
-      "Recheie o marreco",
-      "Asse lentamente",
-      "Regue com o molho"
-    ],
-    "dica_chef": "Prato típico de Brusque",
-    "harmonizacao": "Arroz e repolho roxo",
-    "imagem": "img/receita_090.svg"
-  },
-  {
-    "id": 91,
-    "nome": "Sequência de Camarão",
-    "regiao": "Sul",
-    "estado": "SC",
-    "genero": "Pratos Principais",
-    "pagina": 199,
-    "tempo_minutos": 70,
-    "porcoes": 6,
-    "dificuldade": 2,
-    "ingredientes": [
-      "camarão em várias formas",
-      "massa, risoto e frituras"
-    ],
-    "modo_preparo": [
-      "Prepare camarão em etapas",
-      "Sirva em sequência"
-    ],
-    "dica_chef": "Experiência gastronômica",
-    "harmonizacao": "Vinho branco",
-    "imagem": "img/receita_091.svg"
-  },
-  {
-    "id": 92,
-    "nome": "Entrevero",
-    "regiao": "Sul",
-    "estado": "SC",
-    "genero": "Pratos Principais",
-    "pagina": 201,
-    "tempo_minutos": 60,
-    "porcoes": 6,
-    "dificuldade": 1,
-    "ingredientes": [
-      "carnes variadas",
-      "pinhão",
-      "cebola e pimentão"
-    ],
-    "modo_preparo": [
-      "Refogue as carnes",
-      "Junte pinhão e legumes"
-    ],
-    "dica_chef": "Prato de serra",
-    "harmonizacao": "Arroz e salada",
-    "imagem": "img/receita_092.svg"
-  },
-  {
-    "id": 93,
-    "nome": "Peixe com Banana",
-    "regiao": "Sul",
-    "estado": "SC",
-    "genero": "Pratos Principais",
-    "pagina": 203,
-    "tempo_minutos": 50,
-    "porcoes": 4,
-    "dificuldade": 1,
-    "ingredientes": [
-      "peixe",
-      "banana-da-terra",
-      "tomate e cebola"
-    ],
-    "modo_preparo": [
-      "Asse o peixe com banana",
-      "Regue com molho"
-    ],
-    "dica_chef": "Combinação litorânea",
-    "harmonizacao": "Arroz branco",
-    "imagem": "img/receita_093.svg"
-  },
-  {
-    "id": 94,
-    "nome": "Biscoito de Polvilho",
-    "regiao": "Sul",
-    "estado": "SC",
-    "genero": "Massas e Pães",
-    "pagina": 205,
-    "tempo_minutos": 40,
-    "porcoes": 20,
-    "dificuldade": 1,
-    "ingredientes": [
-      "polvilho",
-      "ovos",
-      "leite e queijo"
-    ],
-    "modo_preparo": [
-      "Misture",
-      "Modele",
-      "Asse"
-    ],
-    "dica_chef": "Leve e crocante",
-    "harmonizacao": "Café ou chá",
-    "imagem": "img/receita_094.svg"
-  },
-  {
-    "id": 95,
     "nome": "Barreado",
     "regiao": "Sul",
     "estado": "PR",
     "genero": "Pratos Principais",
-    "pagina": 207,
-    "tempo_minutos": 240,
-    "porcoes": 8,
-    "dificuldade": 3,
+    "tempo": "14 h",
+    "porcoes": "8 porções",
+    "dificuldade": "Média",
     "ingredientes": [
-      "carne bovina",
-      "bacon",
-      "cebola e temperos",
-      "farinha e banana"
+      "2 kg de patinho ou coxão mole em cubos de 4 cm",
+      "300 g de bacon em cubos",
+      "3 cebolas grandes picadas",
+      "6 dentes de alho amassados",
+      "2 folhas de louro",
+      "1 colher de sopa de cominho em pó",
+      "300 g de farinha de mandioca para a vedação",
+      "200 ml de água morna para a vedação",
+      "Sal a gosto",
+      "Pimenta-do-reino a gosto"
     ],
-    "modo_preparo": [
-      "Cozinhe a carne em panela de barro por horas",
-      "Sirva com farinha e banana"
+    "preparo": [
+      "Misture a carne com o bacon, a cebola, o alho, o louro, o cominho, o sal e a pimenta numa panela de barro. Deixe marinar por 2 horas.",
+      "Cubra a panela com a tampa e vede toda a junção com uma pasta feita de farinha de mandioca e água morna, até não sobrar nenhuma fresta.",
+      "Leve ao forno a 120 °C por 12 horas, sem abrir em nenhum momento.",
+      "Retire do forno, quebre a vedação e mexa com uma colher de pau até a carne se desfazer completamente e virar um creme escuro.",
+      "Sirva sobre farinha de mandioca fina, com banana-da-terra em rodelas e laranja."
     ],
-    "dica_chef": "Panela de barro lacrada",
-    "harmonizacao": "Arroz e laranja",
-    "imagem": "img/receita_095.svg"
+    "dica": "A vedação não é folclore: ela é o que mantém o vapor dentro e cozinha a carne no próprio caldo. Panela mal vedada entrega barreado seco.",
+    "harmonizacao": "Cachaça de Morretes com limão ou um tinto leve.",
+    "imagem": ""
   },
   {
-    "id": 96,
-    "nome": "Carne de Onça",
+    "nome": "Arroz Carreteiro",
     "regiao": "Sul",
-    "estado": "PR",
-    "genero": "Entradas / Petiscos",
-    "pagina": 209,
-    "tempo_minutos": 30,
-    "porcoes": 4,
-    "dificuldade": 2,
+    "estado": "RS",
+    "genero": "Pratos Principais",
+    "tempo": "1 h (+ tempo de dessalgar a carne)",
+    "porcoes": "6 porções",
+    "dificuldade": "Fácil",
     "ingredientes": [
-      "carne bovina crua",
-      "cebola",
-      "gema",
-      "mostarda",
-      "broa"
+      "400 g de charque dessalgado e desfiado",
+      "2 xícaras de arroz agulhinha (400 g)",
+      "1 cebola grande picada",
+      "4 dentes de alho amassados",
+      "2 tomates picados",
+      "3 colheres de sopa de óleo",
+      "1 maço de cebolinha picada",
+      "900 ml de água fervente",
+      "Sal a gosto"
     ],
-    "modo_preparo": [
-      "Tempere a carne crua",
-      "Sirva sobre broa com gema"
+    "preparo": [
+      "Deixe o charque de molho em água fria por 12 horas, trocando a água pelo menos três vezes, depois cozinhe até ficar macío e desfie.",
+      "Doure a carne desfiada no óleo quente até as pontas ficarem levemente crocantes. Reserve.",
+      "Na mesma panela, refogue a cebola, o alho e o tomate até formar um molho.",
+      "Junte o arroz lavado e escorrido e refogue por 2 minutos.",
+      "Volte a carne à panela, cubra com a água fervente e acerte o sal com cuidado -- o charque já é salgado.",
+      "Cozinhe tampado em fogo baixo por 18 minutos, sem mexer.",
+      "Desligue, deixe descansar tampado por 5 minutos e finalize com a cebolinha picada."
     ],
-    "dica_chef": "Iguaria curitibana",
-    "harmonizacao": "Cerveja artesanal",
-    "imagem": "img/receita_096.svg"
+    "dica": "Prove o charque antes de temperar. Se ainda estiver salgado depois de cozido, dessalgue mais um pouco antes de desfiar.",
+    "harmonizacao": "Prato único de fogão de campanha -- pede apenas uma salada verde simples ao lado.",
+    "imagem": ""
   },
   {
-    "id": 97,
-    "nome": "Pinhão na Chapa",
-    "regiao": "Sul",
-    "estado": "PR",
-    "genero": "Acompanhamentos",
-    "pagina": 211,
-    "tempo_minutos": 25,
-    "porcoes": 4,
-    "dificuldade": 1,
-    "ingredientes": [
-      "pinhão",
-      "sal"
-    ],
-    "modo_preparo": [
-      "Cozinhe o pinhão",
-      "Asse na chapa"
-    ],
-    "dica_chef": "Símbolo do inverno paranaense",
-    "harmonizacao": "Entrevero",
-    "imagem": "img/receita_097.svg"
-  },
-  {
-    "id": 98,
-    "nome": "Pierogi",
-    "regiao": "Sul",
-    "estado": "PR",
-    "genero": "Massas e Pães",
-    "pagina": 213,
-    "tempo_minutos": 70,
-    "porcoes": 8,
-    "dificuldade": 2,
-    "ingredientes": [
-      "massa de trigo",
-      "recheio de batata e requeijão",
-      "cebola"
-    ],
-    "modo_preparo": [
-      "Recheie",
-      "Cozinhe",
-      "Doure na manteiga"
-    ],
-    "dica_chef": "Herança polonesa",
-    "harmonizacao": "Salada e nata",
-    "imagem": "img/receita_098.svg"
-  },
-  {
-    "id": 99,
-    "nome": "Bolo de Pinhão",
-    "regiao": "Sul",
-    "estado": "PR",
-    "genero": "Sobremesas",
-    "pagina": 215,
-    "tempo_minutos": 60,
-    "porcoes": 10,
-    "dificuldade": 1,
-    "ingredientes": [
-      "pinhão cozido",
-      "farinha",
-      "ovos",
-      "açúcar"
-    ],
-    "modo_preparo": [
-      "Bata o pinhão",
-      "Misture",
-      "Asse"
-    ],
-    "dica_chef": "Sabor único de pinhão",
-    "harmonizacao": "Café ou chá",
-    "imagem": "img/receita_099.svg"
-  },
-  {
-    "id": 100,
-    "nome": "Cuca de Uva",
+    "nome": "Cuca de Banana",
     "regiao": "Sul",
     "estado": "RS",
     "genero": "Sobremesas",
-    "pagina": 217,
-    "tempo_minutos": 70,
-    "porcoes": 10,
-    "dificuldade": 1,
+    "tempo": "1 h",
+    "porcoes": "12 porções",
+    "dificuldade": "Fácil",
     "ingredientes": [
-      "massa de trigo",
-      "uvas sem semente",
-      "farofa doce de manteiga e açúcar",
-      "canela"
+      "3 xícaras de farinha de trigo (360 g)",
+      "1 xícara de açúcar (200 g)",
+      "3 ovos",
+      "1 xícara de leite integral (240 ml)",
+      "100 g de manteiga derretida",
+      "1 colher de sopa de fermento em pó",
+      "4 bananas maduras em rodelas",
+      "3 colheres de sopa de farinha de trigo para a farofa",
+      "3 colheres de sopa de açúcar para a farofa",
+      "2 colheres de sopa de manteiga gelada para a farofa",
+      "1 colher de chá de canela em pó"
     ],
-    "modo_preparo": [
-      "Prepare a massa",
-      "Distribua as uvas",
-      "Cubra com farofa",
-      "Asse por 35 min"
+    "preparo": [
+      "Bata os ovos com o açúcar até clarear, junte o leite e a manteiga derretida e misture.",
+      "Incorpore a farinha aos poucos, depois o fermento por último, até obter uma massa lisa e um pouco fluida.",
+      "Despeje a massa em uma forma untada e enfarinhada.",
+      "Distribua as rodelas de banana por cima, levemente afundadas na massa.",
+      "Para a farofa, misture a farinha, o açúcar, a canela e a manteiga gelada com as pontas dos dedos até formar migalhas grossas.",
+      "Espalhe a farofa sobre as bananas.",
+      "Asse em forno preaquecido a 180 °C por 35 minutos, até dourar e um palito sair limpo do centro."
     ],
-    "dica_chef": "Tradicional da colonização alemã",
-    "harmonizacao": "Café colonial ou chá",
-    "imagem": "img/receita_100.svg"
+    "dica": "Use bananas bem maduras, quase com pintas pretas -- elas concentram mais açúcar e evitam que a cuca fique ácida.",
+    "harmonizacao": "Café com leite quente, no estilo das mesas de colonos alemães e italianos do Rio Grande do Sul.",
+    "imagem": ""
+  },
+  {
+    "nome": "Camarão na Moranga",
+    "regiao": "Sul",
+    "estado": "SC",
+    "genero": "Pratos Principais",
+    "tempo": "1 h 10 min",
+    "porcoes": "6 porções",
+    "dificuldade": "Média",
+    "ingredientes": [
+      "1 moranga média (cerca de 2 kg)",
+      "800 g de camarão médio limpo",
+      "2 limões espremidos",
+      "1 cebola grande picada",
+      "4 dentes de alho amassados",
+      "2 tomates picados",
+      "200 g de requeijão cremoso",
+      "200 ml de leite de coco",
+      "100 g de queijo mussarela ralado",
+      "3 colheres de sopa de azeite",
+      "1 maço de cebolinha picada",
+      "Sal a gosto"
+    ],
+    "preparo": [
+      "Tempere o camarão com o suco de limão e sal e deixe marinar por 15 minutos.",
+      "Corte uma tampa na moranga, retire as sementes e os fiapos internos com uma colher, sem furar o fundo.",
+      "Pincele o interior da moranga com um pouco de azeite e sal e asse em forno preaquecido a 180 °C por 25 minutos, até a polpa amaciar sem desmanchar.",
+      "Refogue a cebola, o alho e o tomate no azeite restante até formar um molho encorpado.",
+      "Junte o camarão e refogue por 3 minutos, só até mudar de cor.",
+      "Acrescente o requeijão e o leite de coco, misture bem e cozinhe em fogo baixo por 5 minutos.",
+      "Recheie a moranga assada com o creme de camarão, cubra com o queijo ralado.",
+      "Volte ao forno por 10 minutos, só para gratinar o queijo.",
+      "Finalize com cebolinha picada e sirva a moranga inteira à mesa, servindo direto de dentro dela."
+    ],
+    "dica": "Não deixe a moranga assar demais na primeira etapa -- ela precisa ficar firme o suficiente para segurar o recheio de pé.",
+    "harmonizacao": "Arroz branco simples, para não competir com o creme.",
+    "imagem": ""
   }
 ]

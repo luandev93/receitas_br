@@ -1,0 +1,41 @@
+{
+  "_leia_primeiro": {
+    "para_que_serve": "Cada foto precisa de arquivo, licenca, credito e alt. Sem licenca declarada voce nao pode vender o livro. Sem alt ele reprova em acessibilidade nas lojas.",
+    "chave": "use o id da receita gerado pelo build (receita-001-tacaca) ou o numero como texto",
+    "arquivo": "nome do arquivo dentro de img/. Aceita .jpg .png .webp. SVG e ignorado de proposito.",
+    "licenca": "exemplos: Producao propria (c) 2026 | Adobe Stock #123456 Standard License | CC0 1.0 | Unsplash License",
+    "credito": "quem fotografou. Vai impresso abaixo da imagem.",
+    "alt": "descricao objetiva do prato para leitor de tela. Sem 'foto de'.",
+    "especificacao": "2480x1860 px minimo, 300 dpi, sRGB, JPEG qualidade 85, lado maior horizontal"
+  },
+  "receita-001-tacaca": {
+    "arquivo": "teste.png",
+    "licenca": "Teste",
+    "credito": "Teste",
+    "alt": "Teste de encanamento"
+  },
+  "receita-002-acaraje": {
+    "arquivo": "",
+    "licenca": "",
+    "credito": "",
+    "alt": "Prato Acarajé servido e pronto para comer."
+  },
+  "receita-003-galinhada-com-pequi": {
+    "arquivo": "",
+    "licenca": "",
+    "credito": "",
+    "alt": "Prato Galinhada com Pequi servido e pronto para comer."
+  },
+  "receita-004-pao-de-queijo": {
+    "arquivo": "",
+    "licenca": "",
+    "credito": "",
+    "alt": "Prato Pão de Queijo servido e pronto para comer."
+  },
+  "receita-005-barreado": {
+    "arquivo": "",
+    "licenca": "",
+    "credito": "",
+    "alt": "Prato Barreado servido e pronto para comer."
+  }
+}
